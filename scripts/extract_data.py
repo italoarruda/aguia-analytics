@@ -9,6 +9,10 @@ import re
 import json
 import shutil
 from pathlib import Path
+from dotenv import load_dotenv
+
+# load .env from project root (two levels up from scripts/)
+load_dotenv(Path(__file__).parent.parent / ".env")
 
 import anthropic
 

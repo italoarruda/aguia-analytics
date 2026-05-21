@@ -5,22 +5,26 @@ import { Topbar } from "@/components/layout/Topbar";
 import { Card, KpiCard } from "@/components/ui/Card";
 import { countArrayField, countBy, pct } from "@/lib/utils";
 import {
-  BarChart,
-  Bar,
-  XAxis,
-  YAxis,
-  Tooltip,
-  ResponsiveContainer,
-  PieChart,
-  Pie,
-  Cell,
-  Legend,
+  BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer,
+  PieChart, Pie, Cell, Legend,
 } from "recharts";
 import type { Candidate } from "@/lib/types";
 import candidatesRaw from "@/public/data/candidates.json";
 
 const candidates = candidatesRaw as Candidate[];
-const COLORS = ["#00cfff", "#ff6b9d", "#f59e0b", "#22c55e", "#8b5cf6"];
+
+const PALETTE = ["#00cfff","#22c55e","#ec4899","#f59e0b","#8b5cf6","#f97316","#06b6d4","#84cc16"];
+
+const tooltipStyle = {
+  contentStyle: {
+    background: "#0f1929", border: "1px solid #1a2d47",
+    borderRadius: 10, color: "#e8f0fe", fontSize: 12,
+    boxShadow: "0 4px 20px #00000066",
+  },
+  labelStyle: { color: "#e8f0fe", fontWeight: 600 },
+  itemStyle: { color: "#e8f0fe" },
+  cursor: { fill: "rgba(255,255,255,0.03)" },
+};
 
 const FEATURE_LABELS: Record<string, string> = {
   planejamento: "Planejamento personalizado",
@@ -33,274 +37,113 @@ const FEATURE_LABELS: Record<string, string> = {
   comparativo: "Comparativo de desempenho",
 };
 
-function EmptyState({ message }: { message: string }) {
+function EmptyState({ label }: { label: string }) {
   return (
-    <div className="flex items-center justify-center h-48 text-sm text-[var(--text-secondary)]">
-      {message}
+    <div className="flex flex-col items-center justify-center h-48 gap-2">
+      <div className="text-3xl">📊</div>
+      <p className="text-sm font-medium" style={{ color: "var(--text-secondary)" }}>Aguardando extração LLM</p>
+      <p className="text-xs" style={{ color: "var(--text-secondary)", opacity: 0.6 }}>{label}</p>
     </div>
   );
 }
 
-const CustomTooltip = ({
-  active,
-  payload,
-}: {
-  active?: boolean;
-  payload?: { name: string; value: number }[];
-}) => {
-  if (active && payload && payload.length) {
-    return (
-      <div
-        style={{
-          background: "var(--surface)",
-          border: "1px solid var(--border)",
-          borderRadius: 8,
-          padding: "8px 12px",
-          color: "var(--text-primary)",
-          fontSize: 12,
-        }}
-      >
-        <p>{payload[0].name}</p>
-        <p style={{ color: "var(--primary)", fontWeight: 600 }}>{payload[0].value}</p>
-      </div>
-    );
-  }
-  return null;
-};
-
-const tooltipProps = {
-  contentStyle: {
-    background: "var(--surface)",
-    border: "1px solid var(--border)",
-    borderRadius: 8,
-    color: "var(--text-primary)",
-    fontSize: 12,
-  },
-  cursor: { fill: "rgba(255,255,255,0.04)" },
-};
+function CustomLabel({ cx, cy, midAngle, outerRadius, percent, name }: { cx: number; cy: number; midAngle: number; outerRadius: number; percent: number; name: string }) {
+  if (percent < 0.05) return null;
+  const R = Math.PI / 180, r = outerRadius + 28;
+  const x = cx + r * Math.cos(-midAngle * R), y = cy + r * Math.sin(-midAngle * R);
+  return <text x={x} y={y} fill="#e8f0fe" textAnchor={x > cx ? "start" : "end"} dominantBaseline="central" fontSize={11} fontWeight={600}>{`${name} ${(percent * 100).toFixed(0)}%`}</text>;
+}
 
 export default function PlataformaPage() {
-  const withRecomendou = candidates.filter((c) => c.recomendou_plataforma !== undefined);
-  const recomendouCount = withRecomendou.filter((c) => c.recomendou_plataforma === true).length;
+  const withRecomendou  = candidates.filter((c) => c.recomendou_plataforma !== undefined);
+  const withCamicaz     = candidates.filter((c) => c.usa_camicaz !== undefined);
+  const withSentimento  = candidates.filter((c) => c.sentimento_geral);
+  const featuresRaw     = useMemo(() => countArrayField(candidates, "features_plataforma"), []);
 
-  const withCamicaz = candidates.filter((c) => c.usa_camicaz !== undefined);
-  const camicazCount = withCamicaz.filter((c) => c.usa_camicaz === true).length;
+  const recomendouCount = withRecomendou.filter((c) => c.recomendou_plataforma).length;
+  const camicazCount    = withCamicaz.filter((c) => c.usa_camicaz).length;
+  const totalFeatures   = featuresRaw.reduce((s, d) => s + d.value, 0);
+  const positivoCount   = withSentimento.filter((c) => c.sentimento_geral?.includes("positiv")).length;
 
-  const featuresRaw = useMemo(() => countArrayField(candidates, "features_plataforma"), []);
-  const totalFeaturesCitadas = featuresRaw.reduce((acc, d) => acc + d.value, 0);
+  const featuresData = useMemo(() =>
+    featuresRaw.map((d) => ({ name: FEATURE_LABELS[d.name] ?? d.name, value: d.value }))
+  , [featuresRaw]);
 
-  const withSentimento = candidates.filter(
-    (c) => c.sentimento_geral != null && c.sentimento_geral !== ""
-  );
-  const positivoCount = withSentimento.filter((c) =>
-    c.sentimento_geral?.toLowerCase().includes("positiv")
-  ).length;
+  const recomendouData = useMemo(() => [
+    { name: "Sim", value: withRecomendou.filter((c) => c.recomendou_plataforma).length },
+    { name: "Não", value: withRecomendou.filter((c) => !c.recomendou_plataforma).length },
+    { name: "Não mencionado", value: candidates.length - withRecomendou.length },
+  ].filter((d) => d.value > 0), [withRecomendou]);
 
-  const featuresData = useMemo(
-    () =>
-      featuresRaw.map((d) => ({
-        name: FEATURE_LABELS[d.name] ?? d.name,
-        value: d.value,
-      })),
-    [featuresRaw]
-  );
+  const sentimentoData = useMemo(() =>
+    countBy(withSentimento, (c) => {
+      const s = c.sentimento_geral?.toLowerCase() ?? "";
+      if (s.includes("positiv")) return "Positivo";
+      if (s.includes("neutro")) return "Neutro";
+      if (s.includes("misto")) return "Misto";
+      return c.sentimento_geral ?? "Outro";
+    })
+  , [withSentimento]);
 
-  const recomendouData = useMemo(() => {
-    const simCount = withRecomendou.filter((c) => c.recomendou_plataforma === true).length;
-    const naoCount = withRecomendou.filter((c) => c.recomendou_plataforma === false).length;
-    const naoMencionadoCount = candidates.length - withRecomendou.length;
-    return [
-      { name: "Sim", value: simCount },
-      { name: "Não", value: naoCount },
-      { name: "Não mencionado", value: naoMencionadoCount },
-    ].filter((d) => d.value > 0);
-  }, [withRecomendou]);
-
-  const sentimentoData = useMemo(
-    () =>
-      countBy(withSentimento, (c) => {
-        const s = c.sentimento_geral?.toLowerCase() ?? "";
-        if (s.includes("positiv")) return "Positivo";
-        if (s.includes("neutro")) return "Neutro";
-        if (s.includes("misto")) return "Misto";
-        return c.sentimento_geral;
-      }),
-    [withSentimento]
-  );
-
-  const hasLlmData =
-    withRecomendou.length > 0 ||
-    withCamicaz.length > 0 ||
-    featuresRaw.length > 0 ||
-    withSentimento.length > 0;
+  const SENT_COLORS: Record<string, string> = { Positivo: "#22c55e", Neutro: "#f59e0b", Misto: "#00cfff" };
 
   return (
     <div className="flex flex-col h-full overflow-hidden">
       <Topbar title="Analytics da Plataforma" />
       <div className="flex-1 overflow-y-auto p-6 space-y-6">
-        {/* KPI Row */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-          <KpiCard
-            label="% recomendou"
-            value={
-              withRecomendou.length > 0
-                ? pct(recomendouCount, withRecomendou.length)
-                : "—"
-            }
-            sub={
-              withRecomendou.length > 0
-                ? `${recomendouCount} candidatos`
-                : "Dado não disponível"
-            }
-          />
-          <KpiCard
-            label="% usou Camicaz"
-            value={
-              withCamicaz.length > 0
-                ? pct(camicazCount, withCamicaz.length)
-                : "—"
-            }
-            sub={
-              withCamicaz.length > 0
-                ? `${camicazCount} candidatos`
-                : "Dado não disponível"
-            }
-          />
-          <KpiCard
-            label="Features citadas"
-            value={totalFeaturesCitadas > 0 ? totalFeaturesCitadas : "—"}
-            sub={
-              featuresRaw.length > 0
-                ? `${featuresRaw.length} features distintas`
-                : "Dado não disponível"
-            }
-          />
-          <KpiCard
-            label="% sentimento positivo"
-            value={
-              withSentimento.length > 0
-                ? pct(positivoCount, withSentimento.length)
-                : "—"
-            }
-            sub={
-              withSentimento.length > 0
-                ? `${positivoCount} candidatos`
-                : "Dado não disponível"
-            }
-            color="#22c55e"
-          />
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <KpiCard label="% Recomendou" value={withRecomendou.length > 0 ? pct(recomendouCount, withRecomendou.length) : "—"} sub={withRecomendou.length > 0 ? `${recomendouCount} candidatos` : "Aguardando LLM"} index={0} />
+          <KpiCard label="% usou Camicaz" value={withCamicaz.length > 0 ? pct(camicazCount, withCamicaz.length) : "—"} sub={withCamicaz.length > 0 ? `${camicazCount} candidatos` : "Aguardando LLM"} index={3} />
+          <KpiCard label="Menções a Features" value={totalFeatures > 0 ? totalFeatures : "—"} sub={featuresRaw.length > 0 ? `${featuresRaw.length} features distintas` : "Aguardando LLM"} index={4} />
+          <KpiCard label="% Sentimento Positivo" value={withSentimento.length > 0 ? pct(positivoCount, withSentimento.length) : "—"} sub={withSentimento.length > 0 ? `${positivoCount} candidatos` : "Aguardando LLM"} index={3} />
         </div>
 
-        {!hasLlmData && (
-          <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6 text-center text-sm text-[var(--text-secondary)]">
-            Os dados de uso da plataforma ainda não foram extraídos pelo LLM. As análises abaixo estarão disponíveis após a extração.
-          </div>
-        )}
-
-        {/* Features da plataforma */}
-        <Card title="Features da plataforma mais citadas">
+        <Card title="Features da Plataforma mais citadas" accent="cyan">
           {featuresData.length > 0 ? (
-            <ResponsiveContainer width="100%" height={360}>
-              <BarChart
-                data={featuresData}
-                layout="vertical"
-                margin={{ top: 4, right: 24, left: 220, bottom: 4 }}
-              >
-                <XAxis
-                  type="number"
-                  tick={{ fontSize: 11, fill: "var(--text-secondary)" }}
-                  axisLine={false}
-                  tickLine={false}
-                />
-                <YAxis
-                  type="category"
-                  dataKey="name"
-                  width={216}
-                  tick={{ fontSize: 11, fill: "var(--text-secondary)" }}
-                  axisLine={false}
-                  tickLine={false}
-                />
-                <Tooltip {...tooltipProps} />
-                <Bar
-                  dataKey="value"
-                  name="Citações"
-                  fill="var(--primary)"
-                  radius={[0, 4, 4, 0]}
-                />
+            <ResponsiveContainer width="100%" height={380}>
+              <BarChart data={featuresData} layout="vertical" margin={{ top: 4, right: 24, left: 225, bottom: 4 }}>
+                <XAxis type="number" tick={{ fontSize: 11, fill: "#6a8aaa" }} axisLine={false} tickLine={false} />
+                <YAxis type="category" dataKey="name" width={221} tick={{ fontSize: 11, fill: "#6a8aaa" }} axisLine={false} tickLine={false} />
+                <Tooltip {...tooltipStyle} />
+                <Bar dataKey="value" name="Citações" radius={[0, 6, 6, 0]}>
+                  {featuresData.map((_, i) => <Cell key={i} fill={PALETTE[i % PALETTE.length]} />)}
+                </Bar>
               </BarChart>
             </ResponsiveContainer>
-          ) : (
-            <EmptyState message="Dado de features da plataforma ainda não extraído pelo LLM." />
-          )}
+          ) : <EmptyState label="features_plataforma" />}
         </Card>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {/* Recomendaria a plataforma? */}
-          <Card title="Recomendaria a plataforma?">
+          <Card title="Recomendaria a plataforma?" accent="green">
             {recomendouData.length > 0 ? (
-              <ResponsiveContainer width="100%" height={300}>
+              <ResponsiveContainer width="100%" height={320}>
                 <PieChart>
-                  <Pie
-                    data={recomendouData}
-                    cx="50%"
-                    cy="45%"
-                    outerRadius={100}
-                    dataKey="value"
-                    nameKey="name"
-                    label={({ name, percent }) =>
-                      `${name}: ${(percent * 100).toFixed(0)}%`
-                    }
+                  <Pie data={recomendouData} cx="50%" cy="45%" outerRadius={120} innerRadius={50}
+                    dataKey="value" nameKey="name" labelLine={false}
+                    label={(props) => <CustomLabel {...props} />}
                   >
-                    {recomendouData.map((_, i) => (
-                      <Cell key={i} fill={COLORS[i % COLORS.length]} />
-                    ))}
+                    {recomendouData.map((_, i) => <Cell key={i} fill={PALETTE[i]} strokeWidth={0} />)}
                   </Pie>
-                  <Tooltip content={<CustomTooltip />} />
-                  <Legend
-                    formatter={(value) => (
-                      <span style={{ color: "var(--text-secondary)", fontSize: 12 }}>
-                        {value}
-                      </span>
-                    )}
-                  />
+                  <Tooltip {...tooltipStyle} />
+                  <Legend formatter={(v) => <span style={{ color: "#6a8aaa", fontSize: 12 }}>{v}</span>} />
                 </PieChart>
               </ResponsiveContainer>
-            ) : (
-              <EmptyState message="Dado de recomendação ainda não extraído pelo LLM." />
-            )}
+            ) : <EmptyState label="recomendou_plataforma" />}
           </Card>
 
-          {/* Sentimento Geral */}
-          <Card title="Sentimento Geral da Entrevista">
+          <Card title="Sentimento Geral da Entrevista" accent="amber">
             {sentimentoData.length > 0 ? (
-              <ResponsiveContainer width="100%" height={300}>
-                <BarChart
-                  data={sentimentoData}
-                  margin={{ top: 4, right: 16, left: 0, bottom: 4 }}
-                >
-                  <XAxis
-                    dataKey="name"
-                    tick={{ fontSize: 11, fill: "var(--text-secondary)" }}
-                    axisLine={false}
-                    tickLine={false}
-                  />
-                  <YAxis
-                    tick={{ fontSize: 11, fill: "var(--text-secondary)" }}
-                    axisLine={false}
-                    tickLine={false}
-                  />
-                  <Tooltip {...tooltipProps} />
-                  <Bar
-                    dataKey="value"
-                    name="Candidatos"
-                    fill="#22c55e"
-                    radius={[4, 4, 0, 0]}
-                  />
+              <ResponsiveContainer width="100%" height={320}>
+                <BarChart data={sentimentoData} margin={{ top: 4, right: 16, left: 0, bottom: 4 }}>
+                  <XAxis dataKey="name" tick={{ fontSize: 12, fill: "#6a8aaa" }} axisLine={false} tickLine={false} />
+                  <YAxis tick={{ fontSize: 11, fill: "#6a8aaa" }} axisLine={false} tickLine={false} />
+                  <Tooltip {...tooltipStyle} />
+                  <Bar dataKey="value" name="Candidatos" radius={[6, 6, 0, 0]}>
+                    {sentimentoData.map((d, i) => <Cell key={i} fill={SENT_COLORS[d.name] ?? PALETTE[i % PALETTE.length]} />)}
+                  </Bar>
                 </BarChart>
               </ResponsiveContainer>
-            ) : (
-              <EmptyState message="Dado de sentimento geral ainda não extraído pelo LLM." />
-            )}
+            ) : <EmptyState label="sentimento_geral" />}
           </Card>
         </div>
       </div>

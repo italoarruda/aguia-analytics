@@ -10,11 +10,23 @@ export function Topbar({ title }: { title: string }) {
   }, [dark]);
 
   return (
-    <header className="h-12 flex items-center justify-between px-6 border-b border-[var(--border)] bg-[var(--surface)] shrink-0">
-      <h1 className="text-sm font-semibold text-[var(--text-primary)]">{title}</h1>
+    <header
+      className="h-14 flex items-center justify-between px-6 shrink-0 border-b"
+      style={{
+        background: "linear-gradient(90deg, var(--surface) 0%, var(--surface-2) 100%)",
+        borderColor: "var(--border)",
+      }}
+    >
+      <h1
+        className="text-base font-bold tracking-tight"
+        style={{ color: "var(--text-primary)" }}
+      >
+        {title}
+      </h1>
       <button
         onClick={() => setDark(!dark)}
-        className="p-1.5 rounded-lg text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-white/5 transition-colors"
+        className="p-2 rounded-lg transition-colors"
+        style={{ color: "var(--text-secondary)" }}
       >
         {dark ? <Sun size={16} /> : <Moon size={16} />}
       </button>

@@ -3,26 +3,56 @@
 :root {
   --primary: #00cfff;
   --primary-dim: #0099cc;
-  --bg: #0e1628;
-  --surface: #162035;
-  --sidebar: #0a1020;
-  --border: #1e2f4a;
+  --bg: #080e1d;
+  --surface: #0f1929;
+  --surface-2: #162035;
+  --sidebar: #070c18;
+  --border: #1a2d47;
+  --border-bright: #2a4a70;
   --text-primary: #e8f0fe;
-  --text-secondary: #7a9ab8;
+  --text-secondary: #6a8aaa;
   --success: #22c55e;
-  --warning: #d4a017;
-  --danger: #e85d04;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --purple: #8b5cf6;
+  --pink: #ec4899;
+  --orange: #f97316;
+  --teal: #14b8a6;
+  --indigo: #6366f1;
+  --lime: #84cc16;
+
+  /* gradient tokens */
+  --grad-cyan: linear-gradient(135deg, #00cfff22 0%, #00cfff08 100%);
+  --grad-pink: linear-gradient(135deg, #ec489922 0%, #ec489908 100%);
+  --grad-amber: linear-gradient(135deg, #f59e0b22 0%, #f59e0b08 100%);
+  --grad-green: linear-gradient(135deg, #22c55e22 0%, #22c55e08 100%);
+  --grad-purple: linear-gradient(135deg, #8b5cf622 0%, #8b5cf608 100%);
+  --grad-orange: linear-gradient(135deg, #f9731622 0%, #f9731608 100%);
+  --glow-cyan: 0 0 20px #00cfff33;
+  --glow-pink: 0 0 20px #ec489933;
+  --glow-amber: 0 0 20px #f59e0b33;
 }
 
 .light {
   --primary: #0099cc;
   --primary-dim: #007ba8;
-  --bg: #eef3fa;
+  --bg: #e8f0fb;
   --surface: #ffffff;
+  --surface-2: #f0f6ff;
   --sidebar: #dde6f5;
-  --border: #c8d8ec;
+  --border: #c0d4ee;
+  --border-bright: #a0bfe0;
   --text-primary: #0a1a2e;
-  --text-secondary: #4a6685;
+  --text-secondary: #3a5a80;
+  --grad-cyan: linear-gradient(135deg, #00cfff18 0%, #00cfff06 100%);
+  --grad-pink: linear-gradient(135deg, #ec489918 0%, #ec489906 100%);
+  --grad-amber: linear-gradient(135deg, #f59e0b18 0%, #f59e0b06 100%);
+  --grad-green: linear-gradient(135deg, #22c55e18 0%, #22c55e06 100%);
+  --grad-purple: linear-gradient(135deg, #8b5cf618 0%, #8b5cf606 100%);
+  --grad-orange: linear-gradient(135deg, #f9731618 0%, #f9731606 100%);
+  --glow-cyan: none;
+  --glow-pink: none;
+  --glow-amber: none;
 }
 
 * { box-sizing: border-box; }
@@ -31,8 +61,18 @@ body {
   background-color: var(--bg);
   color: var(--text-primary);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-image: radial-gradient(ellipse at 20% 50%, #00cfff0a 0%, transparent 60%),
+                    radial-gradient(ellipse at 80% 20%, #8b5cf60a 0%, transparent 60%);
 }
 
-::-webkit-scrollbar { width: 6px; height: 6px; }
-::-webkit-scrollbar-track { background: var(--surface); }
-::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 3px; }
+
+/* colored card accent borders */
+.card-cyan  { border-top: 2px solid var(--primary) !important; }
+.card-pink  { border-top: 2px solid var(--pink) !important; }
+.card-amber { border-top: 2px solid var(--warning) !important; }
+.card-green { border-top: 2px solid var(--success) !important; }
+.card-purple{ border-top: 2px solid var(--purple) !important; }
+.card-orange{ border-top: 2px solid var(--orange) !important; }
