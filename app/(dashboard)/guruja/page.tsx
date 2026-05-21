@@ -79,7 +79,7 @@ const tooltipProps = {
   cursor: { fill: "rgba(255,255,255,0.04)" },
 };
 
-export default function GurujaPage() {
+export default function PlataformaPage() {
   const withRecomendou = candidates.filter((c) => c.recomendou_guruja !== undefined);
   const recomendouCount = withRecomendou.filter((c) => c.recomendou_guruja === true).length;
 
@@ -136,7 +136,7 @@ export default function GurujaPage() {
 
   return (
     <div className="flex flex-col h-full overflow-hidden">
-      <Topbar title="Guruja — Analytics do Produto" />
+      <Topbar title="Analytics da Plataforma" />
       <div className="flex-1 overflow-y-auto p-6 space-y-6">
         {/* KPI Row */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
@@ -193,12 +193,12 @@ export default function GurujaPage() {
 
         {!hasLlmData && (
           <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6 text-center text-sm text-[var(--text-secondary)]">
-            Os dados de uso da Guruja ainda não foram extraídos pelo LLM. As análises abaixo estarão disponíveis após a extração.
+            Os dados de uso da plataforma ainda não foram extraídos pelo LLM. As análises abaixo estarão disponíveis após a extração.
           </div>
         )}
 
-        {/* Features da Guruja */}
-        <Card title="Features da Guruja mais citadas">
+        {/* Features da plataforma */}
+        <Card title="Features da plataforma mais citadas">
           {featuresData.length > 0 ? (
             <ResponsiveContainer width="100%" height={360}>
               <BarChart
@@ -230,13 +230,13 @@ export default function GurujaPage() {
               </BarChart>
             </ResponsiveContainer>
           ) : (
-            <EmptyState message="Dado de features da Guruja ainda não extraído pelo LLM." />
+            <EmptyState message="Dado de features da plataforma ainda não extraído pelo LLM." />
           )}
         </Card>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {/* Recomendaria a Guruja? */}
-          <Card title="Recomendaria a Guruja?">
+          {/* Recomendaria a plataforma? */}
+          <Card title="Recomendaria a plataforma?">
             {recomendouData.length > 0 ? (
               <ResponsiveContainer width="100%" height={300}>
                 <PieChart>

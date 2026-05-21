@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Guruja Analytics",
+  title: "Live Analytics",
   description: "Dashboard de análise das Lives com Aprovados",
 };
 

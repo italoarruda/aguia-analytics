@@ -19,7 +19,7 @@ const nav = [
   { href: "/metodo", label: "Método de Estudo", icon: BookOpen },
   { href: "/desafios", label: "Desafios", icon: AlertTriangle },
   { href: "/disciplinas", label: "Disciplinas", icon: GraduationCap },
-  { href: "/guruja", label: "Guruja Analytics", icon: Star },
+  { href: "/guruja", label: "Analytics da Plataforma", icon: Star },
 ];
 
 export function Sidebar() {
@@ -27,7 +27,7 @@ export function Sidebar() {
   return (
     <aside className="w-56 shrink-0 h-screen sticky top-0 flex flex-col bg-[var(--sidebar)] border-r border-[var(--border)]">
       <div className="p-4 border-b border-[var(--border)]">
-        <span className="text-[var(--primary)] font-bold text-lg tracking-tight">Guruja Analytics</span>
+        <span className="text-[var(--primary)] font-bold text-lg tracking-tight">Live Analytics</span>
         <p className="text-xs text-[var(--text-secondary)] mt-0.5">Lives com Aprovados</p>
       </div>
       <nav className="flex-1 p-2 space-y-0.5 overflow-y-auto">
