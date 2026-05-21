@@ -27,12 +27,12 @@ export interface Candidate {
   horas_semana?: number | null;
   plataformas_curso?: string[];
   plataformas_questoes?: string[];
-  features_guruja?: string[];
+  features_plataforma?: string[];
   usa_camicaz?: boolean;
   disciplinas_fortes?: string[];
   disciplinas_fracas?: string[];
   desafios?: string[];
   mencionou_desistencia?: boolean;
-  recomendou_guruja?: boolean;
+  recomendou_plataforma?: boolean;
   sentimento_geral?: string | null;
 }

@@ -19,7 +19,7 @@ const nav = [
   { href: "/metodo", label: "Método de Estudo", icon: BookOpen },
   { href: "/desafios", label: "Desafios", icon: AlertTriangle },
   { href: "/disciplinas", label: "Disciplinas", icon: GraduationCap },
-  { href: "/guruja", label: "Analytics da Plataforma", icon: Star },
+  { href: "/plataforma", label: "Analytics da Plataforma", icon: Star },
 ];
 
 export function Sidebar() {

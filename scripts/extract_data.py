@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Extrai dados estruturados de transcrições de entrevistas "Live com Aprovado" (Guruja)
+Extrai dados estruturados de transcrições de entrevistas "Live com Aprovado"
 usando a API do Claude (claude-haiku-4-5) e salva em JSON incremental.
 """
 
@@ -41,13 +41,13 @@ Campos a extrair:
 - horas_semana: number ou null — horas de estudo por semana
 - plataformas_curso: array de strings — plataformas de videoaulas usadas (ex: ["Estratégia", "Direção", "Gran"])
 - plataformas_questoes: array de strings — plataformas de questões usadas (ex: ["TecConcursos", "QConcursos", "CEBRASPE"])
-- features_guruja: array de strings — features da Guruja mencionadas como importantes. Use apenas: "planejamento", "camicaz", "sos", "olho_na_vaga", "consultor", "bizus", "tarefas", "comparativo"
+- features_plataforma: array de strings — features da plataforma mencionadas como importantes. Use apenas: "planejamento", "camicaz", "sos", "olho_na_vaga", "consultor", "bizus", "tarefas", "comparativo"
 - usa_camicaz: boolean — mencionou usar o "Camicaz" ou "Kamicase"
 - disciplinas_fortes: array de strings — disciplinas que se saiu bem
 - disciplinas_fracas: array de strings — disciplinas que teve dificuldade
 - desafios: array de strings — principais obstáculos. Use apenas: "filhos", "trabalho", "mudanca_cidade", "saude_mental", "financeiro", "rotina_militar", "gestacao", "falta_tempo", "outros"
 - mencionou_desistencia: boolean — mencionou querer desistir
-- recomendou_guruja: boolean
+- recomendou_plataforma: boolean
 - sentimento_geral: string — "positivo", "neutro" ou "misto"
 
 Transcrição:

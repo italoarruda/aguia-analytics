@@ -80,13 +80,13 @@ const tooltipProps = {
 };
 
 export default function PlataformaPage() {
-  const withRecomendou = candidates.filter((c) => c.recomendou_guruja !== undefined);
-  const recomendouCount = withRecomendou.filter((c) => c.recomendou_guruja === true).length;
+  const withRecomendou = candidates.filter((c) => c.recomendou_plataforma !== undefined);
+  const recomendouCount = withRecomendou.filter((c) => c.recomendou_plataforma === true).length;
 
   const withCamicaz = candidates.filter((c) => c.usa_camicaz !== undefined);
   const camicazCount = withCamicaz.filter((c) => c.usa_camicaz === true).length;
 
-  const featuresRaw = useMemo(() => countArrayField(candidates, "features_guruja"), []);
+  const featuresRaw = useMemo(() => countArrayField(candidates, "features_plataforma"), []);
   const totalFeaturesCitadas = featuresRaw.reduce((acc, d) => acc + d.value, 0);
 
   const withSentimento = candidates.filter(
@@ -106,8 +106,8 @@ export default function PlataformaPage() {
   );
 
   const recomendouData = useMemo(() => {
-    const simCount = withRecomendou.filter((c) => c.recomendou_guruja === true).length;
-    const naoCount = withRecomendou.filter((c) => c.recomendou_guruja === false).length;
+    const simCount = withRecomendou.filter((c) => c.recomendou_plataforma === true).length;
+    const naoCount = withRecomendou.filter((c) => c.recomendou_plataforma === false).length;
     const naoMencionadoCount = candidates.length - withRecomendou.length;
     return [
       { name: "Sim", value: simCount },
