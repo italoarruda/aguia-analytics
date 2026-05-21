@@ -1,0 +1,3582 @@
+[
+  {
+    "nome": "Jorge Edson Soledade",
+    "sexo": "M",
+    "colocacao": 8,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "03 - Live com Aprovado - Jorge Edson Soledade - 8° lugar Auditor-Fiscal (TI) SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Alex Khouri",
+    "sexo": "M",
+    "colocacao": 130,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "07 - Live com Aprovado - Alex Khouri - 130° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "João Pedro",
+    "sexo": "M",
+    "colocacao": 107,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "08 - Live com Aprovado - João Pedro - 107° lugar Auditor-Fiscal (Gestão Tributária) SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Gabriel Martins de Andrade",
+    "sexo": "M",
+    "colocacao": 23,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCU",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "10 - Live com Aprovado - Gabriel Martins de Andrade - 23° lugar Auditor de Controle Externo (TI) TCU.txt"
+  },
+  {
+    "nome": "Aline de Paula",
+    "sexo": "F",
+    "colocacao": 26,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "100 - Live com Aprovada - Aline de Paula - 26º lugar Auditor Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Bruno Lima",
+    "sexo": "M",
+    "colocacao": 4,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "101 - Live com Aprovado - Bruno Lima - 4º lugar Auditor Fiscal (TI) SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Rafael Ângelo",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SE",
+    "estado": "SE",
+    "modalidade": "ampla",
+    "arquivo": "102 - Live com Aprovado - Rafael Ângelo - 1º lugar Auditor Fiscal (TI) SEFAZ_SE.txt"
+  },
+  {
+    "nome": "Pedro Rossi",
+    "sexo": "M",
+    "colocacao": 8,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "103 - Live com Aprovado - Pedro Rossi - 8º lugar Auditor Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Yan Alves Almeida",
+    "sexo": "M",
+    "colocacao": 19,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "104 - Live com Aprovado - Yan Alves Almeida - 19º lugar Auditor Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Bruno Ferreira",
+    "sexo": "M",
+    "colocacao": 29,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "105 - Live com Aprovado - Bruno Ferreira -  29º lugar Auditor Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Fabricio Silva",
+    "sexo": "M",
+    "colocacao": 5,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "106 - Live com Aprovado - Fabricio Silva - 5º lugar Auditor Fiscal SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Gabriel Fernandes",
+    "sexo": "M",
+    "colocacao": 78,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "107 - Live com Aprovado - Gabriel Fernandes - 78º lugar Auditor Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Leone Carvalho",
+    "sexo": "M",
+    "colocacao": 5,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "108 - Live com Aprovado - Leone Carvalho - 5º lugar Auditor Fiscal (PPP) SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Emanuel Francisco",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "109 - Live com Aprovado - Emanuel Francisco - 2º lugar Auditor Governamental SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Tarcísio de Macedo",
+    "sexo": "M",
+    "colocacao": 8,
+    "cargo": "Agente de Tributos",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "110 - Live com Aprovado - Tarcísio de Macedo - 8º lugar Agente de Tributos SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Rodrigo Lamego",
+    "sexo": "M",
+    "colocacao": 30,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "111 - Live com Aprovado - Rodrigo Lamego - 30º lugar Auditor de Controle Externo (Administração) TCE_SP.txt"
+  },
+  {
+    "nome": "Dayana Laís",
+    "sexo": "F",
+    "colocacao": 1,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "negro",
+    "arquivo": "112 - Live com Aprovada - Dayana Laís - 1º lugar Auditor Fiscal (negro) SEFAZ_PI.txt"
+  },
+  {
+    "nome": "João Francisco",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_RS",
+    "estado": "RS",
+    "modalidade": "ampla",
+    "arquivo": "113 - Live com Aprovado -  João Francisco - 1º lugar Auditor de Controle Externo (Engenharia Civil)TCE_RS.txt"
+  },
+  {
+    "nome": "Aldo Severino",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Oficial PM",
+    "orgao": "PM_CE",
+    "estado": "CE",
+    "modalidade": "ampla",
+    "arquivo": "114 - Live com Aprovado - Aldo Severino - 1º lugar Oficial PM_CE.txt"
+  },
+  {
+    "nome": "Thiago Amaral",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Oficial PM",
+    "orgao": "PM_AP",
+    "estado": "AP",
+    "modalidade": "ampla",
+    "arquivo": "115 - Live com Aprovado - Thiago Amaral - 11ª lugar Oficial PM_AP.txt"
+  },
+  {
+    "nome": "Rennan Medeiros",
+    "sexo": "M",
+    "colocacao": 18,
+    "cargo": "Agente de Tributos",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "116 - Live com Aprovado - Rennan Medeiros - 18º lugar Agente de Tributos SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Rodrigo Marques",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "117 - Live com Aprovado - Rodrigo Marques - 2º lugar Auditor de Controle Externo (TI) TCE_PI.txt"
+  },
+  {
+    "nome": "Lucca Gentil Arruda",
+    "sexo": "M",
+    "colocacao": 14,
+    "cargo": "Agente de Tributos",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "118 - Live com Aprovado - Lucca Gentil Arruda - 14º lugar Agente de Tributos SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Viviane Soares",
+    "sexo": "F",
+    "colocacao": 72,
+    "cargo": "Auditor de Controle Interno",
+    "orgao": "CGE_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "119 - Live com Aprovada - Viviane Soares  - 72° lugar Auditor de Controle Interno CGE_RJ.txt"
+  },
+  {
+    "nome": "Bruno Assumpção",
+    "sexo": "M",
+    "colocacao": 18,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_MT",
+    "estado": "MT",
+    "modalidade": "ampla",
+    "arquivo": "12 - Live com Aprovado - Bruno Assumpção - 18° Fiscal de Tributos Estaduais SEFAZ_MT.txt"
+  },
+  {
+    "nome": "Jonathan José",
+    "sexo": "M",
+    "colocacao": 86,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "120 - Live com Aprovado - Jonathan José - 86° lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Raphael Camargo",
+    "sexo": "M",
+    "colocacao": 12,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "121 - Live com Aprovado - Raphael Camargo - 12º lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Eduardo Luz",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Agente de Tributos",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "122 - Live com Aprovado - Eduardo Luz - 3º lugar Agente de Tributos SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Carlos Eduardo",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "123 - Live com Aprovado - Carlos Eduardo - 6ª lugar Auditor-Fiscal SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Johnny Silva",
+    "sexo": "M",
+    "colocacao": 12,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "124 - Live com Aprovado - Johnny Silva - 12º lugar Auditor de Controle Externo (PPP) TCE_SP.txt"
+  },
+  {
+    "nome": "Amanda Loria",
+    "sexo": "F",
+    "colocacao": 1,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "125 - Live com Aprovada - Amanda Loria - 1º lugar Auditor de Controle Externo (Araraquara) TCE_SP.txt"
+  },
+  {
+    "nome": "Fellipe Sampaio",
+    "sexo": "M",
+    "colocacao": 8,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "126 - Live com Aprovado - Fellipe Sampaio - 8º lugar Auditor-Fiscal SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Cleiton Mousinho",
+    "sexo": "M",
+    "colocacao": 10,
+    "cargo": "Agente de Tributos",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "127 - Live com Aprovado - Cleiton Mousinho - 10° lugar Agente de Tributos SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Caio César",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Analista Fazendário",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "128 - Live com Aprovado - Caio César - 1ª lugar Analista do Tesouro Estadual SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Alexandre Lopo",
+    "sexo": "M",
+    "colocacao": 11,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "129 - Live com Aprovado - Alexandre Lopo - 11º lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Ismael Guimarães Guerreiro",
+    "sexo": "M",
+    "colocacao": 25,
+    "cargo": "Fiscal de Receitas",
+    "orgao": "SEFA_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "13 - Live com Aprovado - Ismael Guimarães Guerreiro - 25° lugar Fiscal de Receitas Estaduais SEFA_PA.txt"
+  },
+  {
+    "nome": "Mariana Lima",
+    "sexo": "F",
+    "colocacao": 4,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "130 - Live com Aprovada - Mariana Lima - 4º lugar Auditor-Fiscal SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Claudir Ewerton",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "131 - Live com Aprovado - Claudir Ewerton - 3ª lugar (PPP) Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Guilherme Guerra",
+    "sexo": "M",
+    "colocacao": 75,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "132 - Live com Aprovado - Guilherme Guerra - 75º lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Ludmila Neves",
+    "sexo": "F",
+    "colocacao": 14,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "133 - Live com Aprovada - Ludmila Neves - 14º lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Eduarda Zangrandi",
+    "sexo": "F",
+    "colocacao": 2,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SE",
+    "estado": "SE",
+    "modalidade": "ampla",
+    "arquivo": "134 - Live com Aprovada - Eduarda Zangrandi - 2º lugar Auditor-Fiscal SEFAZ_SE.txt"
+  },
+  {
+    "nome": "Gilberto Assumpção",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Auditor de Controle Interno",
+    "orgao": "CGM_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "135 - Live com Aprovado - Gilberto Assumpção - 3º lugar Auditor de Controle Interno CGM_SP.txt"
+  },
+  {
+    "nome": "Leandro Vasconcelos",
+    "sexo": "M",
+    "colocacao": 85,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "136 - Live com Aprovado - Leandro Vasconcelos - 85º lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Mariana Valentina",
+    "sexo": "F",
+    "colocacao": 28,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "137 - Live com Aprovada - Mariana Valentina - 28º lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Arthur Corona",
+    "sexo": "M",
+    "colocacao": 41,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "138 - Live com Aprovado - Arthur Corona - 41º lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Vitor Leal",
+    "sexo": "M",
+    "colocacao": 22,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "139 - Live com Aprovado - Vitor Leal -  22º lugar Auditor Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Giovanni Mercuri",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SE",
+    "estado": "SE",
+    "modalidade": "ampla",
+    "arquivo": "140 - Live com Aprovado - Giovanni Mercuri - 1º lugar Auditor-Fiscal SEFAZ_SE.txt"
+  },
+  {
+    "nome": "José Ramos",
+    "sexo": "M",
+    "colocacao": 49,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "141 - Live com Aprovado - José Ramos - 49º lugar Auditor Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Edvaldo Lopes Filho",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SE",
+    "estado": "SE",
+    "modalidade": "ampla",
+    "arquivo": "142 - Live com Aprovado - Edvaldo Lopes Filho - 1º lugar Auditor Fiscal (TI) SEFAZ_SE.txt"
+  },
+  {
+    "nome": "Hiago Moreira",
+    "sexo": "M",
+    "colocacao": 77,
+    "cargo": "Auditor Fiscal",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "143 - Live com Aprovado - Hiago Moreira - 77º lugar Auditor Fiscal SEFAZ PR.txt"
+  },
+  {
+    "nome": "Yan Alves",
+    "sexo": "M",
+    "colocacao": 4,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SE",
+    "estado": "SE",
+    "modalidade": "ampla",
+    "arquivo": "144 - Live com Aprovado - Yan Alves - 4º lugar Auditor Fiscal SEFAZ_SE.txt"
+  },
+  {
+    "nome": "Bruna Mancuzo",
+    "sexo": "F",
+    "colocacao": 9,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "145 - Live com Aprovada - Bruna Mancuzo - 9º lugar Auditor Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Joel Florêncio",
+    "sexo": "M",
+    "colocacao": 50,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "146 - Live com Aprovado - Joel Florêncio - 50º lugar Auditor Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Thadeu Argolo",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "147 - Live com Aprovado - Thadeu Argolo - 3º lugar Auditor Fiscal (TI) SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Wesley Hélio",
+    "sexo": "M",
+    "colocacao": 4,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "negro",
+    "arquivo": "148 - Live com Aprovado - Wesley Hélio - 4º lugar Auditor Fiscal SEFAZ_PI (Negros).txt"
+  },
+  {
+    "nome": "AFRFB",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "AFRFB",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "149 - Live com aprovado - AFRFB - Vinicius Fernandes Felix.txt"
+  },
+  {
+    "nome": "Mário Santos",
+    "sexo": "M",
+    "colocacao": 6,
+    "cargo": "Fiscal de Receitas",
+    "orgao": "SEFA_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "15 - Live com Aprovado - Mário Santos - 6° lugar Fiscal de Receitas Estaduais SEFA_PA.txt"
+  },
+  {
+    "nome": "Cynthia Monteiro",
+    "sexo": "F",
+    "colocacao": 7,
+    "cargo": "Auditor de Controle Interno",
+    "orgao": "CGM_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "150 - Live com Aprovada - Cynthia Monteiro -  7º lugar Auditor de Controle Interno CGM_SP.txt"
+  },
+  {
+    "nome": "Lucas Possodeli da Costa",
+    "sexo": "M",
+    "colocacao": 14,
+    "cargo": "Investigador PC",
+    "orgao": "PC_MS",
+    "estado": "MS",
+    "modalidade": "ampla",
+    "arquivo": "151 - Live com Aprovado - Lucas Possodeli da Costa - 14º lugar Investigador de Polícia Judiciária - PC_MS.txt"
+  },
+  {
+    "nome": "Ana Lencioni",
+    "sexo": "F",
+    "colocacao": 2,
+    "cargo": "Auditor de Controle Interno",
+    "orgao": "CGM_SP",
+    "estado": "SP",
+    "modalidade": "pcd",
+    "arquivo": "152 - Live com Aprovada - Ana Lencioni - 2º lugar PCD Auditor de Controle Interno CGM_SP.txt"
+  },
+  {
+    "nome": "Aline de Paula Ribeiro",
+    "sexo": "F",
+    "colocacao": 44,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "153 - Live com Aprovada - Aline de Paula Ribeiro - 44º Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Ayrton de Araújo",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "cotas",
+    "arquivo": "154 - Live com Aprovado - Ayrton de Araújo - Auditor-Fiscal_ 4ª lugar SEFAZ_RJ (PPI) e 38ª lugar SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Maria Amélia Russi",
+    "sexo": "F",
+    "colocacao": 90,
+    "cargo": "Investigador PC",
+    "orgao": "PC_MS",
+    "estado": "MS",
+    "modalidade": "ampla",
+    "arquivo": "155 - Live com Aprovada - Maria Amélia Russi  - 90º lugar Investigador de Polícia Judiciária - PC_MS.txt"
+  },
+  {
+    "nome": "Jonas Sampaio",
+    "sexo": "M",
+    "colocacao": 225,
+    "cargo": "Oficial Investigador",
+    "orgao": "PC_CE",
+    "estado": "CE",
+    "modalidade": "ampla",
+    "arquivo": "156 - Live com Aprovado - Jonas Sampaio -  225º lugar Oficial Investigador de Polícia - PC_CE.txt"
+  },
+  {
+    "nome": "Gabriela Souza",
+    "sexo": "F",
+    "colocacao": 10,
+    "cargo": "Outro",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "157 - Live com Aprovada - Gabriela Souza - 10º lugar Polícia Federal Administrativo - PF.txt"
+  },
+  {
+    "nome": "Filipe de Araújo",
+    "sexo": "M",
+    "colocacao": 42,
+    "cargo": "Agente de Polícia Federal",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "159 - Live com Aprovado - Filipe de Araújo - 42º lugar Agente de Polícia Federal  - PF.txt"
+  },
+  {
+    "nome": "Felipe Douglas dos Santos Lima",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RN",
+    "estado": "RN",
+    "modalidade": "cotas",
+    "arquivo": "16 - Live com Aprovado - Felipe Douglas dos Santos Lima - 3° lugar (cotas) Auditor-Fiscal SEFAZ_RN.txt"
+  },
+  {
+    "nome": "Paula Ramos",
+    "sexo": "F",
+    "colocacao": 221,
+    "cargo": "Escrivão PC",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "160 - Live com Aprovada - Paula Ramos - 221º lugar Escrivão da Polícia Federal  - PF.txt"
+  },
+  {
+    "nome": "Pedro Gabriel da Silva Bento",
+    "sexo": "M",
+    "colocacao": 108,
+    "cargo": "Agente de Polícia Federal",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "161 - Live com Aprovado - Pedro Gabriel da Silva Bento - 108º lugar Agente de Polícia Federal - PF.txt"
+  },
+  {
+    "nome": "Igor de Paula Moraes",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "negro",
+    "arquivo": "162 - Live com Aprovado - Igor de Paula Moraes - 3º lugar Auditor-Fiscal SEFAZ_PR (negro).txt"
+  },
+  {
+    "nome": "Bruno Brey",
+    "sexo": "M",
+    "colocacao": 415,
+    "cargo": "Agente de Polícia Federal",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "163 - Live com Aprovado - Bruno Brey - 415º lugar Agente de Polícia Federal - PF.txt"
+  },
+  {
+    "nome": "Gabriel Sales",
+    "sexo": "M",
+    "colocacao": 474,
+    "cargo": "Agente de Polícia Federal",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "164 - Live com Aprovado - Gabriel Sales - 474º lugar Agente de Polícia Federal - PF.txt"
+  },
+  {
+    "nome": "João Cunha",
+    "sexo": "M",
+    "colocacao": 958,
+    "cargo": "Agente de Polícia Federal",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "165 - Live com Aprovado - João Cunha - 958º lugar Agente de Polícia Federal - PF.txt"
+  },
+  {
+    "nome": "Vitor D Araújo Poubel",
+    "sexo": "M",
+    "colocacao": 787,
+    "cargo": "Agente de Polícia Federal",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "166 - Live com Aprovado - Vitor D Araújo Poubel - 787º lugar Agente de Polícia Federal - PF.txt"
+  },
+  {
+    "nome": "Angela Gutierrez Marcotti",
+    "sexo": "M",
+    "colocacao": 12,
+    "cargo": "Outro",
+    "orgao": "CGM_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "167 - Live com Aprovado - Angela Gutierrez Marcotti - 12° Auditor Municipal de Controle Interno CGM_SP.txt"
+  },
+  {
+    "nome": "Hebert Gonda",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "ISS_PORTO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "168 - Live com Aprovado - Hebert Gonda - 6ª lugar Auditor-Fiscal ISS_Porto Alegre.txt"
+  },
+  {
+    "nome": "Maxwell de Sousa Paula",
+    "sexo": "M",
+    "colocacao": 35,
+    "cargo": "Escrivão PF",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "169 - Live com Aprovado - Maxwell de Sousa Paula - 35° lugar Escrivão de Polícia Federal - PF.txt"
+  },
+  {
+    "nome": "Felipe de Oliveira Barbosa",
+    "sexo": "M",
+    "colocacao": 97,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "17 - Live com Aprovado - Felipe de Oliveira Barbosa - 97° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Beatriz Lima",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "170 - Live com Aprovado - Beatriz Lima - 1º lugar - CGM_São Paulo (Correição).txt"
+  },
+  {
+    "nome": "Kauan Terra Christiano",
+    "sexo": "M",
+    "colocacao": 19,
+    "cargo": "Agente de Polícia Federal",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "171 - Live com Aprovado - Kauan Terra Christiano - 19º lugar Agente de Polícia Federal - PF.txt"
+  },
+  {
+    "nome": "Fernando Peringer",
+    "sexo": "M",
+    "colocacao": 14,
+    "cargo": "Escrivão PF",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "172 - Live com Aprovado - Fernando Peringer - 14º lugar Escrivão de Polícia Federal PF.txt"
+  },
+  {
+    "nome": "João Talles Tenório Costa",
+    "sexo": "M",
+    "colocacao": 825,
+    "cargo": "Agente de Polícia Federal",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "173 - Live com Aprovado - João Talles Tenório Costa - 825º lugar Agente de Polícia Federal PF.txt"
+  },
+  {
+    "nome": "Caio Marcelo Leal",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "174 - Live com Aprovado - Caio Marcelo Leal - 1° lugar Analista em Finanças Públicas (cargo 3) SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Matheus Rascado Barreto",
+    "sexo": "M",
+    "colocacao": 80,
+    "cargo": "Escrivão PF",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "175 - Live com Aprovado - Matheus Rascado Barreto - 80º lugar Escrivão de Polícia Federal PF.txt"
+  },
+  {
+    "nome": "Adson Bonfim da Silva Azevedo Junior",
+    "sexo": "M",
+    "colocacao": 44,
+    "cargo": "Agente de Polícia Federal",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "176 - Live com Aprovado - Adson Bonfim da Silva Azevedo Junior - 44º lugar Agente de Polícia Federal - PF.txt"
+  },
+  {
+    "nome": "Matheus Ferreira Lima de Andrade",
+    "sexo": "M",
+    "colocacao": 389,
+    "cargo": "Agente de Polícia Federal",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "177 - Live com Aprovado - Matheus Ferreira Lima de Andrade - 389º lugar Agente de Polícia Federal - PF.txt"
+  },
+  {
+    "nome": "Igor dos Santos Matos da Silva",
+    "sexo": "M",
+    "colocacao": 292,
+    "cargo": "Agente de Polícia Federal",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "178 - Live com Aprovado - Igor dos Santos Matos da Silva - 292º lugar Agente de Polícia Federal - PF.txt"
+  },
+  {
+    "nome": "Marcos Medeiros da Silva",
+    "sexo": "M",
+    "colocacao": 12,
+    "cargo": "Agente de Polícia Federal",
+    "orgao": "PF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "179 - Live com Aprovado - Marcos Medeiros da Silva - 12º lugar Agente de Polícia Federal - PF.txt"
+  },
+  {
+    "nome": "Thiago Ribeiro",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "PC_MS",
+    "estado": "MS",
+    "modalidade": "ampla",
+    "arquivo": "18 - Live com Aprovado - Thiago Ribeiro - Aprovado nos cargos DEGASE_RJ; PP_MG; PC_MS; PC_SC.txt"
+  },
+  {
+    "nome": "Rayanne Martins",
+    "sexo": "F",
+    "colocacao": 2,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "180 - Live com Aprovada - Rayanne Martins - 2º lugar Auditor de Controle Externo TCE_PI.txt"
+  },
+  {
+    "nome": "Filipe Siman",
+    "sexo": "M",
+    "colocacao": 14,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "181 - Live com Aprovado - Filipe Siman - 14º lugar Auditor de Controle Externo TCE_SP (Capital).txt"
+  },
+  {
+    "nome": "Leonardo Esteves Cortes Salvio",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "182 - Live com Aprovado - Leonardo Esteves Cortes Salvio - 3º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Diogo Camargo",
+    "sexo": "M",
+    "colocacao": 19,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "183 - Live com Aprovado - Diogo Camargo - 19º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Gabriel Melo",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "184 - Live com Aprovado - Gabriel Melo - 1º lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Gabriel Tostes Bianco",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "185 - Live com Aprovado - Gabriel Tostes Bianco - 2º lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "João Henrique De Souza",
+    "sexo": "M",
+    "colocacao": 24,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "186 - Live com Aprovado - João Henrique De Souza - 24º lugar Auditor de Controle Externo TCE_SP (Capital).txt"
+  },
+  {
+    "nome": "Rodrigo Bomfim Madeira",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "187 - Live com Aprovado - Rodrigo Bomfim Madeira - 2º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Glauberson Almada",
+    "sexo": "M",
+    "colocacao": 26,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "188 - Live com Aprovado - Glauberson Almada - 26º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Vinícius Faleiros",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "189 - Live com Aprovado - Vinícius Faleiros - 1º lugar Auditor de Controle Externo TCE_SP (Ituverava).txt"
+  },
+  {
+    "nome": "Marcus Vinícius Portela",
+    "sexo": "M",
+    "colocacao": 39,
+    "cargo": "Fiscal de Receitas",
+    "orgao": "SEFA_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "19 - Live com Aprovado - Marcus Vinícius Portela - 39° lugar Fiscal de Receitas Estaduais SEFA_PA.txt"
+  },
+  {
+    "nome": "Alan Pereira",
+    "sexo": "M",
+    "colocacao": 16,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "190 - Live com Aprovado - Alan Pereira - 16º lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Kevin Torres Ribeiro",
+    "sexo": "M",
+    "colocacao": 13,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "191 - Live com Aprovado - Kevin Torres Ribeiro - 13º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Davi Teixeira",
+    "sexo": "M",
+    "colocacao": 11,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "192 - Live com Aprovado - Davi Teixeira - 11º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Priscila Paropato Camargo",
+    "sexo": "M",
+    "colocacao": 6,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "193 - Live com Aprovado - Priscila Paropato Camargo - 6º lugar Auditor de Controle Externo TCE_SP.txt"
+  },
+  {
+    "nome": "Lucas Emerique Giffoni",
+    "sexo": "M",
+    "colocacao": 5,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "194 - Live com Aprovado - Lucas Emerique Giffoni - 5º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Alex Khouri",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "195 - Live com Aprovado - Alex Khouri - 1º lugar Auditor de Controle Externo TCE_SP - Administração.txt"
+  },
+  {
+    "nome": "Alderio Gerarde",
+    "sexo": "M",
+    "colocacao": 29,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "196 - Live com Aprovado - Alderio Gerarde - 29º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Nelson Cesário Homem de Mattos",
+    "sexo": "M",
+    "colocacao": 51,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PE",
+    "estado": "PE",
+    "modalidade": "ampla",
+    "arquivo": "197 - Live com Aprovado - Nelson Cesário Homem de Mattos - 51º lugar Auditor-Fiscal SEFAZ_PE.txt"
+  },
+  {
+    "nome": "198 - Live com Aprovado - Ricardo Durso Marcal - 12º lugar Auditor-Fiscal SEFAZ_RJ",
+    "sexo": "M",
+    "colocacao": 12,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "198 - Live com Aprovado - Ricardo Durso Marcal - 12º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "João Pedro Rodrigues",
+    "sexo": "M",
+    "colocacao": 7,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "199 - Live com Aprovado - João Pedro Rodrigues - 7º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Isadora Souza Costa",
+    "sexo": "F",
+    "colocacao": 43,
+    "cargo": "Fiscal de Receitas",
+    "orgao": "SEFA_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "20 - Live com Aprovada - Isadora Souza Costa - 43° lugar Fiscal de Receitas Estaduais SEFA_PA.txt"
+  },
+  {
+    "nome": "Felipe Pelosi da Cruz Gouveia",
+    "sexo": "M",
+    "colocacao": 27,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "200 - Live com Aprovado - Felipe Pelosi da Cruz Gouveia - 27º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Vinícius Esbell",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_RR",
+    "estado": "RR",
+    "modalidade": "ampla",
+    "arquivo": "201 - Live com Aprovado - Vinícius Esbell - 1º lugar Auditor de Controle Externo TCE_RR.txt"
+  },
+  {
+    "nome": "Adriano Lucas Schulz e Silva",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "202 - Live com Aprovado - Adriano Lucas Schulz e Silva - 1º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Alex Khouri",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Outro",
+    "orgao": "CGM_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "203 - Live com Aprovado - Alex Khouri - 1º lugar Auditor Municipal de Controle CGM_SP.txt"
+  },
+  {
+    "nome": "Luiz Alencar",
+    "sexo": "M",
+    "colocacao": 4,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_RR",
+    "estado": "RR",
+    "modalidade": "ampla",
+    "arquivo": "204 - Live com Aprovado - Luiz Alencar - 4º lugar Auditor de Controle Externo TCE_RR.txt"
+  },
+  {
+    "nome": "Gabriel Hecker",
+    "sexo": "M",
+    "colocacao": 4,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "205 - Live com Aprovado - Gabriel Hecker - 4º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Marlon Gomes da Mota",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "206 - Live com Aprovado - Marlon Gomes da Mota - 3º lugar Auditor-Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Cynthia Dias Martins",
+    "sexo": "M",
+    "colocacao": 38,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "207 - Live com Aprovado - Cynthia Dias Martins - 38º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Matheus Galino",
+    "sexo": "M",
+    "colocacao": 651,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "208 - Live com Aprovado - Matheus Galino - 651º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Kelly Albuquerque",
+    "sexo": "M",
+    "colocacao": 189,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "negro",
+    "arquivo": "209 - Live com Aprovado - Kelly Albuquerque - 189º lugar Auditor-Fiscal do Trabalho MTE (Negros).txt"
+  },
+  {
+    "nome": "Walber Willame",
+    "sexo": "M",
+    "colocacao": 22,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RN",
+    "estado": "RN",
+    "modalidade": "ampla",
+    "arquivo": "21 - Live com Aprovado - Walber Willame - 22° lugar Auditor-Fiscal SEFAZ_RN.txt"
+  },
+  {
+    "nome": "Ismael dos Santos Jr",
+    "sexo": "M",
+    "colocacao": 639,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "210 - Live com Aprovado - Ismael dos Santos Jr - 639º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Lucas Bruno",
+    "sexo": "M",
+    "colocacao": 542,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "211 - Live com Aprovado - Lucas Bruno - 542º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Simão Andrade",
+    "sexo": "M",
+    "colocacao": 514,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "212 - Live com Aprovado - Simão Andrade - 514º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Mariana Abreu",
+    "sexo": "M",
+    "colocacao": 239,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "213 - Live com Aprovado - Mariana Abreu - 239º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Luís Felipe Padrão",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "ISS_PORTO",
+    "estado": "BR",
+    "modalidade": "pcd",
+    "arquivo": "214 - Live com Aprovado - Luís Felipe Padrão  - 1º lugar Auditor-Fiscal Tributário (PcD) ISS_Porto Alegre.txt"
+  },
+  {
+    "nome": "Rayssa Caldas",
+    "sexo": "M",
+    "colocacao": 526,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "215 - Live com Aprovado - Rayssa Caldas - 526º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Gabriel Rocha Machado de Oliveira",
+    "sexo": "M",
+    "colocacao": 552,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "216 - Live com Aprovado - Gabriel Rocha Machado de Oliveira - 552º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Arthur Da Silva",
+    "sexo": "M",
+    "colocacao": 30,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "217 - Live com Aprovado - Arthur Da Silva - 30º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Thiago Rossini Cândido de Faria",
+    "sexo": "M",
+    "colocacao": 478,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "218 - Live com Aprovado - Thiago Rossini Cândido de Faria - 478º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Yuri Saraiva David",
+    "sexo": "M",
+    "colocacao": 172,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "219 - Live com Aprovado - Yuri Saraiva David - 172º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Roberto Black",
+    "sexo": "M",
+    "colocacao": 5,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "22 - Live com Aprovado - Roberto Black - 5° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Live com Aprovada",
+    "sexo": "F",
+    "colocacao": 1,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "ISS_POA",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "220 - Live com Aprovada - 1° lugar Auditor-Fiscal ISS_POA - Victória Lange Braga.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Analista Judiciário",
+    "orgao": "TRE_SE",
+    "estado": "SE",
+    "modalidade": "ampla",
+    "arquivo": "221 - Live com Aprovado - 1º lugar Analista Judiciário - Espec. Contabilidade TRE_SE - Mayara Gabrielle.txt"
+  },
+  {
+    "nome": "Carlos Alexandre Alves",
+    "sexo": "M",
+    "colocacao": 271,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "222 - Live com Aprovado - Carlos Alexandre Alves - 271º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Alexandre Garcia Santos",
+    "sexo": "M",
+    "colocacao": 324,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "223 - Live com Aprovado - Alexandre Garcia Santos - 324º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Erick Brussolo",
+    "sexo": "M",
+    "colocacao": 105,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "224 - Live com Aprovado - Erick Brussolo - 105º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Franceilma Araújo",
+    "sexo": "M",
+    "colocacao": 106,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "225 - Live com Aprovado - Franceilma Araújo - 106º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Rhuam Diego",
+    "sexo": "M",
+    "colocacao": 10,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "227 - Live com Aprovado - Rhuam Diego - 10º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Pedro Moura",
+    "sexo": "M",
+    "colocacao": 274,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "228 - Live com Aprovado - Pedro Moura - 274º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "João Wesley Lemos",
+    "sexo": "M",
+    "colocacao": 17,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "229 - Live com Aprovado - João Wesley Lemos - 17º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Pedro Luiz Marcondes Correa",
+    "sexo": "M",
+    "colocacao": 105,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "23 - Live com Aprovado - Pedro Luiz Marcondes Correa - 105° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "José Francisco Yamaguti",
+    "sexo": "M",
+    "colocacao": 135,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "230 - Live com Aprovado - José Francisco Yamaguti - 135º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Carla dos Anjos",
+    "sexo": "F",
+    "colocacao": 6,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "ISS_JABOATÃO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "231 - Live com Aprovada - Carla dos Anjos - 6° lugar Auditor-Fiscal ISS_Jaboatão dos Guararapes.txt"
+  },
+  {
+    "nome": "Tiago Vizzotto",
+    "sexo": "M",
+    "colocacao": 82,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "232 - Live com Aprovado - Tiago Vizzotto - 82º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Gustavo Vianna Alves",
+    "sexo": "M",
+    "colocacao": 375,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "MTE",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "233 - Live com Aprovado - Gustavo Vianna Alves - 375º lugar Auditor-Fiscal do Trabalho MTE.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "ISS_CUIABÁ",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "235 - Live com Aprovado - 1º lugar Auditor-Fiscal ISS_Cuiabá - Amadeu Soares Corrêa.txt"
+  },
+  {
+    "nome": "Rodrigo Rianelly De Macedo",
+    "sexo": "M",
+    "colocacao": 4,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "ISS_CUIABÁ",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "236 - Live com Aprovado - Rodrigo Rianelly De Macedo - 4º lugar Auditor-Fiscal ISS_Cuiabá.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "ISS_VALINHOS",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "237 - Live com Aprovado - 1º lugar Auditor-Fiscal ISS_Valinhos - Luiz Henrique Machado.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "ISS_MACAÉ",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "238 - Live com Aprovado  - 1º lugar Auditor-Fiscal ISS_Macaé - Gabriel Tostes Bianco.txt"
+  },
+  {
+    "nome": "Simone de Araújo",
+    "sexo": "F",
+    "colocacao": 16,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_AC",
+    "estado": "AC",
+    "modalidade": "ampla",
+    "arquivo": "239 - Live com Aprovada - Simone de Araújo - 16º lugar Auditor da Receita Estadual SEFAZ_AC.txt"
+  },
+  {
+    "nome": "Luiz Augusto Menardi",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Fiscal de Receitas",
+    "orgao": "SEFA_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "24 - Live com Aprovado - Luiz Augusto Menardi - 1° lugar Fiscal de Receitas Estaduais SEFA_PA.txt"
+  },
+  {
+    "nome": "Live com Aprovada",
+    "sexo": "F",
+    "colocacao": 1,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_AC",
+    "estado": "AC",
+    "modalidade": "ampla",
+    "arquivo": "240 - Live com Aprovada - 1º lugar Auditor de Controle Externo (Direito) TCE_AC - Ana Valdizia Da Silva.txt"
+  },
+  {
+    "nome": "Minoru Sasaki",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "241 - Live com Aprovado - Minoru Sasaki - 1º lugar Auditor de Controle Externo TCE_PA.txt"
+  },
+  {
+    "nome": "Silas Brandão dos Santos",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "242 - Live com Aprovado - Silas Brandão dos Santos - 3º lugar Auditor de Controle Externo TCE_PA.txt"
+  },
+  {
+    "nome": "Henrique dos Reis Neto",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "243 - Live com Aprovado - Henrique dos Reis Neto - 1º lugar Auditor de Controle Externo TCE_PA.txt"
+  },
+  {
+    "nome": "Bruno Peixoto",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Outro",
+    "orgao": "CVM",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "244 - Live com Aprovado - Bruno Peixoto - 2º lugar Analista CVM (Perfil 4 - Mercado de Capitais).txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "ISS_NOVA",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "245 - Live com Aprovado - 1º lugar Auditor-Fiscal ISS_Nova Iguaçu - Bernardo De Morais Assunção.txt"
+  },
+  {
+    "nome": "Lucas Brito Nobrega",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "ISS_JABOATÃO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "246 - Live com Aprovado -  Lucas Brito Nobrega - 1º lugar Auditor-Fiscal ISS_Jaboatão dos Guararapes.txt"
+  },
+  {
+    "nome": "Amanda Albuquerque Lopes",
+    "sexo": "F",
+    "colocacao": 5,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "ISS_NOVA",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "247 - Live com Aprovada - Amanda Albuquerque Lopes - 5º lugar Auditor-Fiscal ISS_Nova Iguaçu.txt"
+  },
+  {
+    "nome": "Bruno José Santos",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_GO",
+    "estado": "GO",
+    "modalidade": "ampla",
+    "arquivo": "248 - Live com Aprovado - Bruno José Santos - 2º lugar Auditor de Controle Externo TCE_GO (Contábil).txt"
+  },
+  {
+    "nome": "Kamilla Borges",
+    "sexo": "F",
+    "colocacao": 9,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_GO",
+    "estado": "GO",
+    "modalidade": "ampla",
+    "arquivo": "249 - Live com Aprovada - Kamilla Borges - 9º lugar Auditor de Controle Externo TCE_GO (Judiciária).txt"
+  },
+  {
+    "nome": "Carlos Magno Pinto Monteiro",
+    "sexo": "M",
+    "colocacao": 72,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "25 - Live com Aprovado - Carlos Magno Pinto Monteiro  - 72° lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Lucas Monteiro",
+    "sexo": "M",
+    "colocacao": 7,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_GO",
+    "estado": "GO",
+    "modalidade": "ampla",
+    "arquivo": "250 - Live com Aprovado - Lucas Monteiro - 7º lugar Auditor de Controle Externo TCE_GO.txt"
+  },
+  {
+    "nome": "Filipe Robbi",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Inspetor CVM",
+    "orgao": "CVM",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "251 - Live com Aprovado - Filipe Robbi  - 2º lugar Inspetor CVM (Perfil 1 - Mercado de Capitais).txt"
+  },
+  {
+    "nome": "Diogo Mendes Viana",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_GO",
+    "estado": "GO",
+    "modalidade": "ampla",
+    "arquivo": "252 - Live com Aprovado - Diogo Mendes Viana - 3º lugar Auditor de Controle Externo TCE_GO (Contábeis).txt"
+  },
+  {
+    "nome": "João Carlos de Medeiros",
+    "sexo": "M",
+    "colocacao": 36,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_AC",
+    "estado": "AC",
+    "modalidade": "ampla",
+    "arquivo": "253 - Live com Aprovado - João Carlos de Medeiros - 36º lugar Auditor da Receita Estadual SEFAZ_AC.txt"
+  },
+  {
+    "nome": "Raphael de Almeida Campbell",
+    "sexo": "M",
+    "colocacao": 34,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_AC",
+    "estado": "AC",
+    "modalidade": "ampla",
+    "arquivo": "254 - Live com Aprovado - Raphael de Almeida Campbell - 34º lugar Auditor da Receita Estadual SEFAZ_AC.txt"
+  },
+  {
+    "nome": "Live com Aprovada",
+    "sexo": "F",
+    "colocacao": 1,
+    "cargo": "Outro",
+    "orgao": "STN",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "256 - Live com Aprovada - 1º lugar Auditor Federal de Finanças e Controle STN - Ana Paula Araújo Ribeiro.txt"
+  },
+  {
+    "nome": "Mila De Mônaco Silva",
+    "sexo": "F",
+    "colocacao": 2,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCE_BA",
+    "estado": "BA",
+    "modalidade": "cotas",
+    "arquivo": "257 - Live com Aprovada - Mila De Mônaco Silva - 2º lugar (cotas) Auditor de Controle Externo TCE_BA.txt"
+  },
+  {
+    "nome": "Yan Alves Almeida",
+    "sexo": "M",
+    "colocacao": 21,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_AC",
+    "estado": "AC",
+    "modalidade": "ampla",
+    "arquivo": "259 - Live com Aprovado - Yan Alves Almeida - 21º lugar Auditor da Receita Estadual SEFAZ_AC.txt"
+  },
+  {
+    "nome": "Gabriel Fernandes Santos",
+    "sexo": "M",
+    "colocacao": 32,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "26 - Live com Aprovado - Gabriel Fernandes Santos - 32° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Yuri Machado Rodrigues",
+    "sexo": "M",
+    "colocacao": 10,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_AC",
+    "estado": "AC",
+    "modalidade": "ampla",
+    "arquivo": "260 - Live com Aprovado - Yuri Machado Rodrigues - 10º lugar Auditor da Receita Estadual SEFAZ_AC.txt"
+  },
+  {
+    "nome": "Robson Alves",
+    "sexo": "M",
+    "colocacao": 13,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_AC",
+    "estado": "AC",
+    "modalidade": "ampla",
+    "arquivo": "261 - Live com Aprovado - Robson Alves - 13º lugar Auditor da Receita Estadual SEFAZ_AC.txt"
+  },
+  {
+    "nome": "Carlos Murilo Ferreira",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_AC",
+    "estado": "AC",
+    "modalidade": "ampla",
+    "arquivo": "262 - Live com Aprovado - Carlos Murilo Ferreira - 2º lugar Auditor da Receita Estadual SEFAZ_AC.txt"
+  },
+  {
+    "nome": "Ricardo Durso Marcal",
+    "sexo": "M",
+    "colocacao": 18,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_AC",
+    "estado": "AC",
+    "modalidade": "ampla",
+    "arquivo": "263 - Live com Aprovado - Ricardo Durso Marcal - 18º lugar Auditor da Receita Estadual SEFAZ_AC.txt"
+  },
+  {
+    "nome": "Arthur Medeiros Brandão",
+    "sexo": "M",
+    "colocacao": 4,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_AC",
+    "estado": "AC",
+    "modalidade": "ampla",
+    "arquivo": "264 - Live com Aprovado - Arthur Medeiros Brandão - 4º lugar Auditor da Receita Estadual SEFAZ_AC.txt"
+  },
+  {
+    "nome": "Livia Vivas Marins",
+    "sexo": "F",
+    "colocacao": 5,
+    "cargo": "Outro",
+    "orgao": "CGE_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "265 - Live com Aprovada -  Livia Vivas Marins - 5º lugar Auditora do Estado CGE_RJ.txt"
+  },
+  {
+    "nome": "Glauberson Almada",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_AC",
+    "estado": "AC",
+    "modalidade": "ampla",
+    "arquivo": "266 - Live com aprovado - Glauberson Almada - 3º lugar Auditor da Receita Estadual SEFAZ_AC.txt"
+  },
+  {
+    "nome": "João Darc",
+    "sexo": "M",
+    "colocacao": 4,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "268 - Live com Aprovado - João Darc - 4º lugar no ISS Ribeirão Preto.txt"
+  },
+  {
+    "nome": "TCE_BA",
+    "sexo": "M",
+    "colocacao": 9,
+    "cargo": "Outro",
+    "orgao": "TCE_BA",
+    "estado": "BA",
+    "modalidade": "ampla",
+    "arquivo": "269 - Live com aprovado - Rômulo Pedrosa - TCE_BA - 9º lugar.txt"
+  },
+  {
+    "nome": "Willamys Barbosa da Silva",
+    "sexo": "M",
+    "colocacao": 5,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFA_PA",
+    "estado": "PA",
+    "modalidade": "cotas",
+    "arquivo": "27 - Live com Aprovado - Willamys Barbosa da Silva - 5° lugar (cotas) Auditor-Fiscal SEFA_PA.txt"
+  },
+  {
+    "nome": "Jefferson Canteiro",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCDF",
+    "estado": "BR",
+    "modalidade": "pcd",
+    "arquivo": "270 - Live com Aprovado - Jefferson Canteiro - 2º lugar (PcD) Auditor de Controle Externo TCDF.txt"
+  },
+  {
+    "nome": "Marco Lopez",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "271 - Live com Aprovado - Marco Lopez - 3º lugar no ISS Ribeirão Preto.txt"
+  },
+  {
+    "nome": "Raiane Rocha",
+    "sexo": "F",
+    "colocacao": 3,
+    "cargo": "Auditor de Controle Externo",
+    "orgao": "TCDF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "272 - Live com Aprovada - Raiane Rocha - 3° Lugar Auditor de Controle Externo TCDF.txt"
+  },
+  {
+    "nome": "Matheus Pires",
+    "sexo": "M",
+    "colocacao": 29,
+    "cargo": "Outro",
+    "orgao": "TCDF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "273 - Live com Aprovado - Matheus Pires - 29º lugar no TCDF.txt"
+  },
+  {
+    "nome": "Saulo Brito",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "274 - Live com Aprovado - Saulo Brito - Aprovado em 3° Lugar no TCE BA.txt"
+  },
+  {
+    "nome": "Eduarda Copatti",
+    "sexo": "F",
+    "colocacao": 4,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "275 - Live com Aprovada - Eduarda Copatti - 4º lugar na Câmara dos Deputados (Contador).txt"
+  },
+  {
+    "nome": "Alessandro Rissi Malta",
+    "sexo": "M",
+    "colocacao": 7,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "276 - Live com aprovado - Alessandro Rissi Malta - 7º lugar no ISS_SP.txt"
+  },
+  {
+    "nome": "Saulo de Souza Lima",
+    "sexo": "M",
+    "colocacao": 54,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "277 - Live com Aprovado - Saulo de Souza Lima - 54º lugar no ISS_SP.txt"
+  },
+  {
+    "nome": "Katarina Moura",
+    "sexo": "F",
+    "colocacao": 11,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "278 - Live com Aprovada - Katarina Moura - 11º lugar no ISS_SP.txt"
+  },
+  {
+    "nome": "Daniel Kahuhiko",
+    "sexo": "M",
+    "colocacao": 16,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "279 - Live com Aprovado - Daniel Kahuhiko - 16º no ISS_SP.txt"
+  },
+  {
+    "nome": "Vitor Miniati Dolorico",
+    "sexo": "M",
+    "colocacao": 59,
+    "cargo": "Fiscal de Receitas",
+    "orgao": "SEFA_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "28 - Live com Aprovado - Vitor Miniati Dolorico - 59° lugar Fiscal de Receitas Estaduais SEFA_PA.txt"
+  },
+  {
+    "nome": "Live com Aprovada_ Larissa Grutzmacher",
+    "sexo": "F",
+    "colocacao": 27,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "280 - Live com Aprovada_ Larissa Grutzmacher - 27º lugar no ISS_SP!.txt"
+  },
+  {
+    "nome": "Live com Aprovado_ Leonardo Silva Pires",
+    "sexo": "M",
+    "colocacao": 6,
+    "cargo": "Outro",
+    "orgao": "ISS_CAMPOS",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "281 - Live com Aprovado_ Leonardo Silva Pires - 6º lugar ISS_Campos (RJ).txt"
+  },
+  {
+    "nome": "Live com Aprovado_ Renato Talalas",
+    "sexo": "M",
+    "colocacao": 12,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "282 - Live com Aprovado_ Renato Talalas - 12º lugar ISS_SP.txt"
+  },
+  {
+    "nome": "Live com Aprovada",
+    "sexo": "F",
+    "colocacao": 1,
+    "cargo": "Outro",
+    "orgao": "ISS_CAMPOS",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "283 - Live com Aprovada - 1º lugar ISS_Campos (RJ) - Carolina Tristão.txt"
+  },
+  {
+    "nome": "Paulo Egídio",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "CGDF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "284 - Live com Aprovado - Paulo Egídio - CGDF e TCDF!.txt"
+  },
+  {
+    "nome": "Leonardo de Melo Brito Junior",
+    "sexo": "M",
+    "colocacao": 9,
+    "cargo": "Outro",
+    "orgao": "TCDF",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "285 - Live com Aprovado - Leonardo de Melo Brito Junior - 9º lugar no TCDF.txt"
+  },
+  {
+    "nome": "Thiago Giorni",
+    "sexo": "M",
+    "colocacao": 21,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "286 - Live com Aprovado - Thiago Giorni - 21º lugar no ISS_SP.txt"
+  },
+  {
+    "nome": "Willian de Paula",
+    "sexo": "M",
+    "colocacao": 20,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "287 - Live com Aprovado - Willian de Paula - 20º lugar no ISS_SP.txt"
+  },
+  {
+    "nome": "Betina Grillo",
+    "sexo": "M",
+    "colocacao": 35,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "288 - Live com aprovada - Betina Grillo - 35º lugar no ISS_SP.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "289 - Live com Aprovado - 2º no ISS-Fortaleza - Cesar Augusto Costa Filho.txt"
+  },
+  {
+    "nome": "Paulo Gomes Da Costa Filho",
+    "sexo": "M",
+    "colocacao": 7,
+    "cargo": "Analista Fazendário",
+    "orgao": "SEFAZ_PI",
+    "estado": "PI",
+    "modalidade": "ampla",
+    "arquivo": "29 - Live com Aprovado -  Paulo Gomes Da Costa Filho - 7° lugar Analista Tesouro Estadual SEFAZ_PI.txt"
+  },
+  {
+    "nome": "Yuri Rosendo",
+    "sexo": "M",
+    "colocacao": 27,
+    "cargo": "Outro",
+    "orgao": "ISS_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "290 - Live com Aprovado - Yuri Rosendo - 27º no ISS_RJ.txt"
+  },
+  {
+    "nome": "Felippe Constantino",
+    "sexo": "M",
+    "colocacao": 15,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "291 - Live com Aprovado - Felippe Constantino - 15º no ISS_SP.txt"
+  },
+  {
+    "nome": "Diogo Tournour",
+    "sexo": "M",
+    "colocacao": 28,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "292 - Live com Aprovado - Diogo Tournour - 28º no ISS_SP.txt"
+  },
+  {
+    "nome": "Giovana Coletto",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "293 - Live com Aprovado - Giovana Coletto - 9ª no ISS_SP.txt"
+  },
+  {
+    "nome": "Luiz Bento",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Outro",
+    "orgao": "ISS_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "294 - Live com Aprovado - Luiz Bento - 2º lugar no ISS_SP - Gestão Tributária.txt"
+  },
+  {
+    "nome": "Augusto Tozoni",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_MT",
+    "estado": "MT",
+    "modalidade": "ampla",
+    "arquivo": "295 - Live com Aprovado - Augusto Tozoni - aprovado na SEFAZ_MT, SEFAZ_MG, SEFAZ_AM e SEFAZ_SC (Analista).txt"
+  },
+  {
+    "nome": "Mariana Malheiros",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_MG",
+    "estado": "MG",
+    "modalidade": "ampla",
+    "arquivo": "296 - Live com Aprovado - Mariana Malheiros - 94ª na SEFAZ_MG.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "297 - Live com Aprovado - 1º lugar ISS-Fortaleza - Andeson Izidorio.txt"
+  },
+  {
+    "nome": "Diego Pacheco",
+    "sexo": "M",
+    "colocacao": 14,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_MT",
+    "estado": "MT",
+    "modalidade": "ampla",
+    "arquivo": "298 - Live com aprovado - Diego Pacheco - 14º na SEFAZ_MT.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 13,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "299 - Live com Aprovado - 13º no ISS-Fortaleza - Brenno Teixeira.txt"
+  },
+  {
+    "nome": "301 - Live com Aprovada 7ª no ISS_RJ (Negros) - Mariana Oliveira",
+    "sexo": "F",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "ISS_RJ",
+    "estado": "RJ",
+    "modalidade": "negro",
+    "arquivo": "301 - Live com Aprovada 7ª no ISS_RJ (Negros) - Mariana Oliveira.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 21,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "302 - Live com Aprovado - 21º na SEFAZ MT - Diogo de Carvalho.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 34,
+    "cargo": "Outro",
+    "orgao": "ISS_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "303 - Live com Aprovado - 34º no ISS_RJ - Addan Gracindo.txt"
+  },
+  {
+    "nome": "Live com Aprovada",
+    "sexo": "F",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "ISS_FORTALEZA",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "304 - Live com Aprovada - 5ª no ISS_Fortaleza - Thaís Portela.txt"
+  },
+  {
+    "nome": "Live com Aprovada",
+    "sexo": "F",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "ISS_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "305 - Live com Aprovada - 37ª no ISS_RJ - Aline Huguenin.txt"
+  },
+  {
+    "nome": "Live com Aprovada",
+    "sexo": "F",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "ISS_FORTALEZA",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "306 - Live com Aprovada - 14ª no ISS_Fortaleza - Isadora Alves.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 32,
+    "cargo": "Outro",
+    "orgao": "ISS_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "307 - Live com Aprovado - 32º no ISS_RJ - Kaio Lages.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 21,
+    "cargo": "Outro",
+    "orgao": "ISS_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "308 - Live com Aprovado - 21º no ISS_RJ - Marcus Vinicius.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 35,
+    "cargo": "Outro",
+    "orgao": "ISS_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "309 - Live com Aprovado - 35º no ISS_RJ - Kaique Cabral.txt"
+  },
+  {
+    "nome": "Francisco Marcílio Fernandes",
+    "sexo": "M",
+    "colocacao": 24,
+    "cargo": "Fiscal de Receitas",
+    "orgao": "SEFA_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "31 - Live com Aprovado - Francisco Marcílio Fernandes - 24° lugar Fiscal de Receitas Estaduais SEFA_PA.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 36,
+    "cargo": "Outro",
+    "orgao": "ISS_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "310 - Live com Aprovado - 36º no ISS_RJ - Helio Pacheco.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 29,
+    "cargo": "Outro",
+    "orgao": "ISS_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "311 - Live com Aprovado - 29º no ISS_RJ - Mauro Júnior.txt"
+  },
+  {
+    "nome": "Live com Aprovado",
+    "sexo": "M",
+    "colocacao": 16,
+    "cargo": "Outro",
+    "orgao": "ISS_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "312 - Live com Aprovado - 16º no ISS_RJ - Erik Placco.txt"
+  },
+  {
+    "nome": "Live Com Aprovado",
+    "sexo": "M",
+    "colocacao": 11,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "313 - Live Com Aprovado - 11º Lugar no ISS RJ - Thiago Quintanilha.txt"
+  },
+  {
+    "nome": "Live Com Aprovado",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "314 - Live Com Aprovado - 2º Lugar no ISS RJ - Jorge Henriques.txt"
+  },
+  {
+    "nome": "Live Com Aprovada",
+    "sexo": "F",
+    "colocacao": 13,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "316 - Live Com Aprovada - 13º Lugar no ISS RJ - Thaiany Schwantes.txt"
+  },
+  {
+    "nome": "Live Com Aprovado",
+    "sexo": "M",
+    "colocacao": 9,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "317 - Live Com Aprovado - 9º Lugar no ISS RJ - Jonas Custódio.txt"
+  },
+  {
+    "nome": "Live Com Aprovado",
+    "sexo": "M",
+    "colocacao": 8,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "318 - Live Com Aprovado - 8º Lugar no ISS RJ - Marcus Tovalino.txt"
+  },
+  {
+    "nome": "Live Com Aprovado",
+    "sexo": "M",
+    "colocacao": 10,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "319 - Live Com Aprovado - 10º lugar no ISS RJ - Gabriel Zorthea.txt"
+  },
+  {
+    "nome": "Renato Pereira de Menezes",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Fiscal de Receitas",
+    "orgao": "SEFA_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "32 - Live com Aprovado - Renato Pereira de Menezes - 3° lugar Fiscal de Receitas Estaduais SEFA_PA.txt"
+  },
+  {
+    "nome": "Live Com Aprovado",
+    "sexo": "M",
+    "colocacao": 6,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "320 - Live Com Aprovado - 6º lugar no ISS RJ - Pedro Rossi.txt"
+  },
+  {
+    "nome": "Live Com Aprovado",
+    "sexo": "M",
+    "colocacao": 4,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "321 - Live Com Aprovado - 4º lugar no ISS RJ - Felipe Falco.txt"
+  },
+  {
+    "nome": "Live com Aprovada",
+    "sexo": "F",
+    "colocacao": 3,
+    "cargo": "ISS Auditor",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "322 - Live com Aprovada - 3º lugar no ISS RJ - Evelyn Curvelo.txt"
+  },
+  {
+    "nome": "SEFAZ MG",
+    "sexo": "F",
+    "colocacao": 54,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "324 - Live com Aprovada - SEFAZ MG - Thaynara Oliveira 54º lugar.txt"
+  },
+  {
+    "nome": "AFRFB",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Outro",
+    "orgao": "AFRFB",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "325 - Live com Aprovado - AFRFB - Leonardo Braga  2º lugar.txt"
+  },
+  {
+    "nome": "AFRFB",
+    "sexo": "M",
+    "colocacao": 120,
+    "cargo": "Outro",
+    "orgao": "AFRFB",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "326 - Live com Aprovado - AFRFB - Eduardo Caetano 120º lugar.txt"
+  },
+  {
+    "nome": "Live com aprovado",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor Fiscal",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "327 - Live com aprovado - 1° Colocado para Auditor Fiscal da SEFAZ MT - Johnatan Harrison.txt"
+  },
+  {
+    "nome": "Marcelo Ravizzini",
+    "sexo": "M",
+    "colocacao": 115,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "328 - Bate papo com aprovado na SEF MG - Marcelo Ravizzini - 115°.txt"
+  },
+  {
+    "nome": "AFRFB",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "AFRFB",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "329 - Live com aprovado - AFRFB - Yves Matheus Carneiro Gomes.txt"
+  },
+  {
+    "nome": "Paula Mathias Correia Santos",
+    "sexo": "F",
+    "colocacao": 25,
+    "cargo": "Fiscal de Receitas",
+    "orgao": "SEFA_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "33 - Live com Aprovada - Paula Mathias Correia Santos - 25° lugar Fiscal de Receitas Estaduais SEFA_PA.txt"
+  },
+  {
+    "nome": "SEFAZ MG",
+    "sexo": "M",
+    "colocacao": 66,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "330 - Live com Aprovado - SEFAZ MG - Elton Nunes  66º lugar - Auditoria.txt"
+  },
+  {
+    "nome": "SEFAZ MG",
+    "sexo": "F",
+    "colocacao": 243,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "331 - Live com Aprovada - SEFAZ MG - Francyely Monteiro 243º lugar - Auditoria.txt"
+  },
+  {
+    "nome": "SEFAZ MG",
+    "sexo": "M",
+    "colocacao": 6,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "332 - Live com Aprovado - SEFAZ MG - João Sena 6º lugar - Auditoria.txt"
+  },
+  {
+    "nome": "SEFAZ MG",
+    "sexo": "M",
+    "colocacao": 6,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "333 - Live com Aprovado - SEFAZ MG - Henrique Grossi 6º lugar - Tributação.txt"
+  },
+  {
+    "nome": "SEFAZ MG",
+    "sexo": "M",
+    "colocacao": 31,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "334 - Live com Aprovado - SEFAZ MG - Vinicius Jenner 31º lugar - Auditoria.txt"
+  },
+  {
+    "nome": "SEFAZ MG",
+    "sexo": "M",
+    "colocacao": 144,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "335 - Live com Aprovado - SEFAZ MG - Bruno Sabadini 144º lugar - Auditoria.txt"
+  },
+  {
+    "nome": "SEFAZ MG",
+    "sexo": "M",
+    "colocacao": 21,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "336 - Live com Aprovado - SEFAZ MG - Pedro Escoqui  21º lugar - Auditoria.txt"
+  },
+  {
+    "nome": "SEFAZ MG",
+    "sexo": "M",
+    "colocacao": 9,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "337 - Live com Aprovado - SEFAZ MG - Filipe Duarte 9º lugar - Tributação.txt"
+  },
+  {
+    "nome": "SEFAZ MG",
+    "sexo": "M",
+    "colocacao": 125,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "338 - Live com Aprovado - SEFAZ MG - Horácio Roque 125º lugar - Auditoria.txt"
+  },
+  {
+    "nome": "AFRFB",
+    "sexo": "F",
+    "colocacao": 8,
+    "cargo": "Outro",
+    "orgao": "AFRFB",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "339 - Live com Aprovada - AFRFB - Priscila Acquarone 8º lugar.txt"
+  },
+  {
+    "nome": "SEFAZ MG",
+    "sexo": "F",
+    "colocacao": 258,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "340 - Live com Aprovada - SEFAZ MG - Ana Paula Torres 258º lugar - Auditoria.txt"
+  },
+  {
+    "nome": "SEFAZ MG",
+    "sexo": "M",
+    "colocacao": 159,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "341 - Live com Aprovado - SEFAZ MG - Felipe Niero 159º lugar.txt"
+  },
+  {
+    "nome": "AFRFB",
+    "sexo": "F",
+    "colocacao": 77,
+    "cargo": "Outro",
+    "orgao": "AFRFB",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "342 - Live com Aprovada - AFRFB - Ana Flávia 77º lugar.txt"
+  },
+  {
+    "nome": "AFRFB",
+    "sexo": "M",
+    "colocacao": 11,
+    "cargo": "Outro",
+    "orgao": "AFRFB",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "343 - Live com Aprovado - AFRFB - Renan Mazzini 11º lugar.txt"
+  },
+  {
+    "nome": "344 - Live com Aprovado na SEF MG - João Carlos Filho 178° - Auditoria",
+    "sexo": "M",
+    "colocacao": 178,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "344 - Live com Aprovado na SEF MG - João Carlos Filho 178° - Auditoria.txt"
+  },
+  {
+    "nome": "Yuri Souza",
+    "sexo": "M",
+    "colocacao": 9,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "345 - SEF_MG - Live com aprovado - Yuri Souza - 9º.txt"
+  },
+  {
+    "nome": "Janiuci Batista",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "346 - SEF_MG - Live com Aprovado - Janiuci Batista - 128ª colocada.txt"
+  },
+  {
+    "nome": "347 - Live com aprovado na SEF MG - Lucas Nogueira 183º - Auditoria",
+    "sexo": "M",
+    "colocacao": 183,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "347 - Live com aprovado na SEF MG - Lucas Nogueira 183º - Auditoria.txt"
+  },
+  {
+    "nome": "348 - Live com aprovado na SEF MG - Heitor Castro 47º - TI",
+    "sexo": "M",
+    "colocacao": 47,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "348 - Live com aprovado na SEF MG - Heitor Castro 47º - TI.txt"
+  },
+  {
+    "nome": "349 - Live com aprovado na SEF MG - Marcio Ferreira 57º - TI",
+    "sexo": "M",
+    "colocacao": 57,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "349 - Live com aprovado na SEF MG - Marcio Ferreira 57º - TI.txt"
+  },
+  {
+    "nome": "Herbert Ferreira Conceição",
+    "sexo": "M",
+    "colocacao": 20,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "cotas",
+    "arquivo": "35 - Live com Aprovado - Herbert Ferreira Conceição - 20° lugar (cotas) Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "350 - Live com aprovado na SEF MG - Thiago Vassalo 55º - Auditoria",
+    "sexo": "M",
+    "colocacao": 55,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "350 - Live com aprovado na SEF MG - Thiago Vassalo 55º - Auditoria.txt"
+  },
+  {
+    "nome": "351 - Live com aprovado na SEF MG - Guilherme Paiva 218° - Auditoria",
+    "sexo": "M",
+    "colocacao": 218,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "351 - Live com aprovado na SEF MG - Guilherme Paiva 218° - Auditoria.txt"
+  },
+  {
+    "nome": "352 - Live com Aprovada na SEF MG - Camila Soares 14ª PcD - Auditoria",
+    "sexo": "F",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "pcd",
+    "arquivo": "352 - Live com Aprovada na SEF MG - Camila Soares 14ª PcD - Auditoria.txt"
+  },
+  {
+    "nome": "353 - Live com aprovado SEF_MG - Felipe Calzavara 106º Auditoria e Fiscalização",
+    "sexo": "M",
+    "colocacao": 106,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "353 - Live com aprovado SEF_MG - Felipe Calzavara 106º Auditoria e Fiscalização.txt"
+  },
+  {
+    "nome": "Vitor Alney",
+    "sexo": "M",
+    "colocacao": 250,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "354 - LIVE com Aprovado na SEF MG - Vitor Alney - 250° Auditoria.txt"
+  },
+  {
+    "nome": "355 - Live com Aprovada na SEF MG - Lanna Luckman Araújo 7° - Auditoria",
+    "sexo": "F",
+    "colocacao": 7,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "355 - Live com Aprovada na SEF MG - Lanna Luckman Araújo 7° - Auditoria.txt"
+  },
+  {
+    "nome": "Mariana Queiroz",
+    "sexo": "F",
+    "colocacao": 12,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "356 - Guruja_ Live com Aprovada na SEFAZ-PE - Mariana Queiroz - 12º lugar.txt"
+  },
+  {
+    "nome": "357 - Live com Aprovada na SEF MG - Carolina Faria 216 ° - Auditoria",
+    "sexo": "F",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "357 - Live com Aprovada na SEF MG - Carolina Faria 216 ° - Auditoria.txt"
+  },
+  {
+    "nome": "358 - Live com Aprovado na SEF MG - Luiz Roberto Andrade 25 ° - Auditoria",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "358 - Live com Aprovado na SEF MG - Luiz Roberto Andrade 25 ° - Auditoria.txt"
+  },
+  {
+    "nome": "359 - Live com Aprovada na SEF MG - Thayra Mendes 82° - Auditoria",
+    "sexo": "F",
+    "colocacao": 82,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "359 - Live com Aprovada na SEF MG - Thayra Mendes 82° - Auditoria.txt"
+  },
+  {
+    "nome": "Igor Machado Nossa",
+    "sexo": "M",
+    "colocacao": 71,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "36 - Live com Aprovado - Igor Machado Nossa - 71° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "360 - Live com Aprovada na SEF MG - Lívia Terra 93° - Auditoria",
+    "sexo": "F",
+    "colocacao": 93,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "360 - Live com Aprovada na SEF MG - Lívia Terra 93° - Auditoria.txt"
+  },
+  {
+    "nome": "361 - Live com Aprovado na SEF MG - Solano Vallory 6° - Auditoria",
+    "sexo": "M",
+    "colocacao": 6,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "361 - Live com Aprovado na SEF MG - Solano Vallory 6° - Auditoria.txt"
+  },
+  {
+    "nome": "362 - Live com Aprovado na SEF MG - Silvio Henrique 51° - Auditoria",
+    "sexo": "M",
+    "colocacao": 51,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "362 - Live com Aprovado na SEF MG - Silvio Henrique 51° - Auditoria.txt"
+  },
+  {
+    "nome": "363 - Live com Aprovado na SEF MG - Gabriel Lopes 11° - Auditoria",
+    "sexo": "M",
+    "colocacao": 11,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "363 - Live com Aprovado na SEF MG - Gabriel Lopes 11° - Auditoria.txt"
+  },
+  {
+    "nome": "Juliana de Araujo",
+    "sexo": "F",
+    "colocacao": 8,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "364 - Guruja_ Live com Aprovada na SEFAZ-PE - Juliana de Araujo - 8º lugar.txt"
+  },
+  {
+    "nome": "Edson Moreira",
+    "sexo": "M",
+    "colocacao": 48,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "365 - Guruja_ Live com Aprovado na SEFAZ-AP - Edson Moreira - 48º Fiscal.txt"
+  },
+  {
+    "nome": "Marília Luz",
+    "sexo": "F",
+    "colocacao": 19,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "366 - Guruja_ Live com Aprovada na SEFAZ-AP - Marília Luz - 19º Auditor e 27º Fiscal.txt"
+  },
+  {
+    "nome": "367 - Guruja_ Live com Aprovado na SEFAZ-AP - Kelson Cunha 2° Colocado Auditor",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "367 - Guruja_ Live com Aprovado na SEFAZ-AP - Kelson Cunha 2° Colocado Auditor.txt"
+  },
+  {
+    "nome": "368 - Guruja_ Live com Aprovado na SEFAZ-AP - Alan Sales",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "368 - Guruja_ Live com Aprovado na SEFAZ-AP - Alan Sales.txt"
+  },
+  {
+    "nome": "369 - Guruja_ Live com Aprovada na SEFAZ-AP - Fernanda de Assis - Auditor (16º) Fiscal (40º)",
+    "sexo": "F",
+    "colocacao": 16,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "369 - Guruja_ Live com Aprovada na SEFAZ-AP - Fernanda de Assis - Auditor (16º) Fiscal (40º).txt"
+  },
+  {
+    "nome": "André Feijó",
+    "sexo": "M",
+    "colocacao": 7,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_RN",
+    "estado": "RN",
+    "modalidade": "ampla",
+    "arquivo": "37 - Live com Aprovado - André Feijó - 7° lugar Auditor-Fiscal SEFAZ_RN.txt"
+  },
+  {
+    "nome": "370 - Guruja_ Live com Aprovado na SEFAZ-AP - Heraldo Cañizo - Fiscal (10º) Auditor (31º)",
+    "sexo": "M",
+    "colocacao": 10,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "370 - Guruja_ Live com Aprovado na SEFAZ-AP - Heraldo Cañizo - Fiscal (10º) Auditor (31º).txt"
+  },
+  {
+    "nome": "Marília Luz",
+    "sexo": "F",
+    "colocacao": 19,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "371 - Guruja_ Live com Aprovada na SEFAZ-AP - Marília Luz - 19º Auditor e 27º Fiscal.txt"
+  },
+  {
+    "nome": "372 - Guruja_ Live com Aprovado na SEFAZ-AP - Kelson Cunha 2° Colocado Auditor",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "372 - Guruja_ Live com Aprovado na SEFAZ-AP - Kelson Cunha 2° Colocado Auditor.txt"
+  },
+  {
+    "nome": "373 - Guruja_ Live com Aprovada na SEFAZ-AP e SEFAZ-BA - Camylla  Soares",
+    "sexo": "F",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "373 - Guruja_ Live com Aprovada na SEFAZ-AP e SEFAZ-BA - Camylla  Soares.txt"
+  },
+  {
+    "nome": "374 - Guruja_ Live com Aprovado na SEFAZ-AP - Alan Sales",
+    "sexo": "M",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "374 - Guruja_ Live com Aprovado na SEFAZ-AP - Alan Sales.txt"
+  },
+  {
+    "nome": "375 - Guruja_ Live com Aprovada na SEFAZ-AP - Fernanda de Assis - Auditor (16º) Fiscal (40º)",
+    "sexo": "F",
+    "colocacao": 16,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "375 - Guruja_ Live com Aprovada na SEFAZ-AP - Fernanda de Assis - Auditor (16º) Fiscal (40º).txt"
+  },
+  {
+    "nome": "376 - Guruja_ Live com Aprovado na SEFAZ-AP - Heraldo Cañizo - Fiscal (10º) Auditor (31º)",
+    "sexo": "M",
+    "colocacao": 10,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "376 - Guruja_ Live com Aprovado na SEFAZ-AP - Heraldo Cañizo - Fiscal (10º) Auditor (31º).txt"
+  },
+  {
+    "nome": "377 - Guruja_ Live com Aprovada na SEFAZ-AP e SEFAZ-BA - Camylla  Soares",
+    "sexo": "F",
+    "colocacao": null,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "377 - Guruja_ Live com Aprovada na SEFAZ-AP e SEFAZ-BA - Camylla  Soares.txt"
+  },
+  {
+    "nome": "378 - Guruja_ Live com Aprovada na SEFAZ-AP - Fernanda de Assis - Auditor (16º) Fiscal (40º)",
+    "sexo": "F",
+    "colocacao": 16,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "378 - Guruja_ Live com Aprovada na SEFAZ-AP - Fernanda de Assis - Auditor (16º) Fiscal (40º).txt"
+  },
+  {
+    "nome": "379 - Guruja_ Live com Aprovado na SEFAZ-AP - Heraldo Cañizo - Fiscal (10º) Auditor (31º)",
+    "sexo": "M",
+    "colocacao": 10,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "379 - Guruja_ Live com Aprovado na SEFAZ-AP - Heraldo Cañizo - Fiscal (10º) Auditor (31º).txt"
+  },
+  {
+    "nome": "Luan Wangara",
+    "sexo": "M",
+    "colocacao": 18,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "38 - Live com Aprovado - Luan Wangara - 18° lugar Auditor-Fiscal SEFAZ_PA e 30° Auditor-Fiscal SEFAZ_MT.txt"
+  },
+  {
+    "nome": "Gustavo Burity",
+    "sexo": "M",
+    "colocacao": 4,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "380 - Guruja_ Live com Aprovado na SEFAZ-SE - Gustavo Burity - 4° Lugar!.txt"
+  },
+  {
+    "nome": "Larissa Albuquerque",
+    "sexo": "M",
+    "colocacao": 7,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "381 - Guruja_ Live com Aprovado na SEFAZ-SE - Larissa Albuquerque - 7° Lugar!.txt"
+  },
+  {
+    "nome": "Felipe Niero Costa",
+    "sexo": "M",
+    "colocacao": 8,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "382 - Guruja_ Live com Aprovado na SEFAZ-AM - Felipe Niero Costa - 8º Lugar!.txt"
+  },
+  {
+    "nome": "Fabio Spinelli",
+    "sexo": "M",
+    "colocacao": 4,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "383 - Guruja_ Live com Aprovado na SEFA-PA - Fabio Spinelli - 4° Lugar!.txt"
+  },
+  {
+    "nome": "Gabriel Cavalcanti",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Outro",
+    "orgao": "OUTRO",
+    "estado": "BR",
+    "modalidade": "ampla",
+    "arquivo": "384 - Guruja_ Live com Aprovado na SEFA-PA - Gabriel Cavalcanti - 3° Lugar!.txt"
+  },
+  {
+    "nome": "Henrique Carneiro Caputo",
+    "sexo": "M",
+    "colocacao": 34,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "39 - Live com Aprovado - Henrique Carneiro Caputo - 34° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Rômulo dos Santos Valente",
+    "sexo": "M",
+    "colocacao": 15,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "cotas",
+    "arquivo": "40 - Live com Aprovado - Rômulo dos Santos Valente - 15° lugar (cotas) Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Kilmer de Souza e Silva",
+    "sexo": "M",
+    "colocacao": 12,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_MT",
+    "estado": "MT",
+    "modalidade": "ampla",
+    "arquivo": "41 - Live com Aprovado - Kilmer de Souza e Silva - 12° lugar Auditor-Fiscal SEFAZ_MT.txt"
+  },
+  {
+    "nome": "Diego Gamarano",
+    "sexo": "M",
+    "colocacao": 100,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "43 - Live com Aprovado - Diego Gamarano - 100° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Pedro Gonçalves",
+    "sexo": "M",
+    "colocacao": 19,
+    "cargo": "Fiscal de Receitas",
+    "orgao": "SEFA_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "45 - Live com Aprovado - Pedro Gonçalves - 19° lugar  Fiscal de Receitas Estaduais SEFA_PA.txt"
+  },
+  {
+    "nome": "Lucas Medeiros Pimenta",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_MT",
+    "estado": "MT",
+    "modalidade": "negro",
+    "arquivo": "46 - Live com Aprovado - Lucas Medeiros Pimenta - 1° lugar Fiscal de Tributos Estaduais SEFAZ_MT (negro).txt"
+  },
+  {
+    "nome": "Fernando Fernandes",
+    "sexo": "M",
+    "colocacao": 35,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "47 - Live com Aprovado - Fernando Fernandes - 35° lugar Auditor-Fiscal (TI) SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Diogo Sanches",
+    "sexo": "M",
+    "colocacao": 67,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "48 - Live com Aprovado - Diogo Sanches - 67° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Hugo Ridão",
+    "sexo": "M",
+    "colocacao": 7,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_MT",
+    "estado": "MT",
+    "modalidade": "ampla",
+    "arquivo": "49 - Live com Aprovado - Hugo Ridão - 7° lugar Auditor-Fiscal SEFAZ_MT.txt"
+  },
+  {
+    "nome": "Laura Beatriz Lersch",
+    "sexo": "F",
+    "colocacao": 53,
+    "cargo": "Outro",
+    "orgao": "SEFA_PA",
+    "estado": "PA",
+    "modalidade": "ampla",
+    "arquivo": "51 - Live com Aprovada - Laura Beatriz Lersch  - 53° lugar Fiscal SEFA_PA.txt"
+  },
+  {
+    "nome": "João Carlos Daniel Barros",
+    "sexo": "M",
+    "colocacao": 26,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "52 - Live com Aprovado - João Carlos Daniel Barros - 26° lugar Auditor-Fiscal (TI) SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Luiz Fernando Prado",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "53 - Live com Aprovado - Luiz Fernando Prado - 2° lugar Auditor-Fiscal (TI) SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Bruno Augusto De Castilho Guilhermino",
+    "sexo": "M",
+    "colocacao": 177,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "54 - Live com Aprovado - Bruno Augusto De Castilho Guilhermino - 177° lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Pedro Mamfrim",
+    "sexo": "M",
+    "colocacao": 22,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "55 - Live com Aprovado - Pedro Mamfrim - 22° lugar Auditor-Fiscal (TI) SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Marcelo Marques",
+    "sexo": "M",
+    "colocacao": 212,
+    "cargo": "Escrivão PC",
+    "orgao": "PC_SC",
+    "estado": "SC",
+    "modalidade": "ampla",
+    "arquivo": "57 - Live com Aprovado - Marcelo Marques -  212° lugar Escrivão PC_SC.txt"
+  },
+  {
+    "nome": "Felipe Bastos de Mello",
+    "sexo": "M",
+    "colocacao": 292,
+    "cargo": "Outro",
+    "orgao": "PC_SC",
+    "estado": "SC",
+    "modalidade": "ampla",
+    "arquivo": "58 - Live com Aprovado - Felipe Bastos de Mello - 292° lugar Investigador PC_SC.txt"
+  },
+  {
+    "nome": "Rogério Júnior",
+    "sexo": "M",
+    "colocacao": 92,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "59 - Live com Aprovado - Rogério Júnior -  92° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "João Takiti Maffei Idehara",
+    "sexo": "M",
+    "colocacao": 125,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "60 - Live com Aprovado - João Takiti Maffei Idehara - 125° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Daniel Ribeiro Kacelnik",
+    "sexo": "M",
+    "colocacao": 102,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "61 - Live com Aprovado - Daniel Ribeiro Kacelnik  - 102° lugar Auditor-Fiscal - SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Maria Eduarda Bleinroth",
+    "sexo": "F",
+    "colocacao": 113,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "62 - Live com Aprovada - Maria Eduarda Bleinroth -  113° lugar Auditora-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Kauane Nascimento",
+    "sexo": "F",
+    "colocacao": 127,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "63 - Live com Aprovada - Kauane Nascimento - 127° lugar Auditora-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Juliana Farias",
+    "sexo": "F",
+    "colocacao": 145,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "64 - Live com Aprovada - Juliana Farias  - 145° lugar Auditora-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Wanderley Audi Pimentel",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SE",
+    "estado": "SE",
+    "modalidade": "ampla",
+    "arquivo": "65 - Live com Aprovado - Wanderley Audi Pimentel  -  3° lugar Auditor-Fiscal SEFAZ_SE.txt"
+  },
+  {
+    "nome": "André Correa",
+    "sexo": "M",
+    "colocacao": 81,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "66 - Live com Aprovado - André Correa - 81° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Danilo Tadachi Nishida",
+    "sexo": "M",
+    "colocacao": 1,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SE",
+    "estado": "SE",
+    "modalidade": "pcd",
+    "arquivo": "69 - Live com Aprovado - Danilo Tadachi Nishida - 1° lugar (PCD) Auditor-Fiscal SEFAZ_SE.txt"
+  },
+  {
+    "nome": "Luyam Vargas Paraíba",
+    "sexo": "M",
+    "colocacao": 44,
+    "cargo": "Outro",
+    "orgao": "PC_SC",
+    "estado": "SC",
+    "modalidade": "ampla",
+    "arquivo": "70 - Live com Aprovado - Luyam Vargas Paraíba - 44° lugar Investigador PC_SC.txt"
+  },
+  {
+    "nome": "Gabriel Borges",
+    "sexo": "M",
+    "colocacao": 150,
+    "cargo": "Outro",
+    "orgao": "PC_SC",
+    "estado": "SC",
+    "modalidade": "ampla",
+    "arquivo": "71 - Live com Aprovado - Gabriel Borges - 150° lugar Agente PC_SC.txt"
+  },
+  {
+    "nome": "Thayara Siqueira",
+    "sexo": "F",
+    "colocacao": 27,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "72 - Live com Aprovada - Thayara Siqueira - 27° lugar Auditora-Fiscal (TI) SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Vinícius Rodrigues Souza",
+    "sexo": "M",
+    "colocacao": 39,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "73 - Live com aprovado - Vinícius Rodrigues Souza - 39° lugar Auditor-Fiscal (TI) SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Vinícius Amadeu Santana",
+    "sexo": "M",
+    "colocacao": 104,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "74 - Live com Aprovado - Vinícius Amadeu Santana - 104° lugar Auditor SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Guilherme Cortes",
+    "sexo": "M",
+    "colocacao": 118,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "75 - Live com Aprovado - Guilherme Cortes - 118° lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Felipe Calheira de Oliveira",
+    "sexo": "M",
+    "colocacao": 41,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "77 - Live com Aprovado - Felipe Calheira de Oliveira - 41° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Guilherme Guerra",
+    "sexo": "M",
+    "colocacao": 2,
+    "cargo": "Outro",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "78 - Live com aprovado - Guilherme Guerra - 2° lugar Auditor SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Guilherme Angstmann",
+    "sexo": "M",
+    "colocacao": 37,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "79 - Live com Aprovado - Guilherme Angstmann - 37° lugar Auditor-Fiscal (TI) SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Renan Cirilo",
+    "sexo": "M",
+    "colocacao": 148,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "80 - Live com aprovado - Renan Cirilo - 148° lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Nikolas Hartmann",
+    "sexo": "M",
+    "colocacao": 96,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_PR",
+    "estado": "PR",
+    "modalidade": "ampla",
+    "arquivo": "81 - Live com Aprovado - Nikolas Hartmann  - 96° lugar Auditor-Fiscal SEFAZ_PR.txt"
+  },
+  {
+    "nome": "Vládia de Souza",
+    "sexo": "F",
+    "colocacao": 119,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "82 - Live com Aprovada - Vládia de Souza - 119° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Rodrigo Serpellone",
+    "sexo": "M",
+    "colocacao": 51,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "83 - Live com Aprovado - Rodrigo Serpellone  - 51° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "João Guilherme Alvarenga",
+    "sexo": "M",
+    "colocacao": 37,
+    "cargo": "Auditor-Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "84 - Live com Aprovado - João Guilherme Alvarenga - 37° lugar Auditor-Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Diogo Wunderlich",
+    "sexo": "M",
+    "colocacao": 112,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "85 - Live com Aprovado - Diogo Wunderlich - 112º lugar Auditor Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Pedro Henrique",
+    "sexo": "M",
+    "colocacao": 75,
+    "cargo": "Oficial Investigador",
+    "orgao": "PC_ES",
+    "estado": "ES",
+    "modalidade": "ampla",
+    "arquivo": "86 - Live com Aprovado - Pedro Henrique - 75º lugar Oficial Investigador de Polícia PC_ES.txt"
+  },
+  {
+    "nome": "Leon Cader",
+    "sexo": "M",
+    "colocacao": 61,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "87 - Live com Aprovado - Leon Cader - 61º lugar Auditor Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Raphael Paixão",
+    "sexo": "M",
+    "colocacao": 27,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "88 - Live com Aprovado - Raphael Paixão - 27º lugar Auditor Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Jonas Dias",
+    "sexo": "M",
+    "colocacao": 93,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "89 - Live com Aprovado - Jonas Dias - 93º lugar Auditor Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Rodrigo Martins",
+    "sexo": "M",
+    "colocacao": 63,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "90 - Live com Aprovado - Rodrigo Martins - 63º lugar Auditor Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Cirilo Júnior",
+    "sexo": "M",
+    "colocacao": 125,
+    "cargo": "Oficial Investigador",
+    "orgao": "PC_ES",
+    "estado": "ES",
+    "modalidade": "ampla",
+    "arquivo": "91 - Live com Aprovado - Cirilo Júnior - 125º Oficial Investigador de Polícia PC_ES.txt"
+  },
+  {
+    "nome": "Caio Girão",
+    "sexo": "M",
+    "colocacao": 21,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "92 - Live com Aprovado - Caio Girão - 21º lugar Auditor Fiscal (TI) SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Ariel Milena",
+    "sexo": "F",
+    "colocacao": 263,
+    "cargo": "Oficial Investigador",
+    "orgao": "PC_ES",
+    "estado": "ES",
+    "modalidade": "ampla",
+    "arquivo": "93 - Live com Aprovada - Ariel Milena - 263º Oficial Investigador de Polícia PC_ES.txt"
+  },
+  {
+    "nome": "Guilherme Cômodo",
+    "sexo": "M",
+    "colocacao": 118,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "94 - Live com Aprovado - Guilherme Cômodo - 118º lugar Auditor Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Carolina Sachet",
+    "sexo": "F",
+    "colocacao": 206,
+    "cargo": "Oficial Investigador",
+    "orgao": "PC_ES",
+    "estado": "ES",
+    "modalidade": "ampla",
+    "arquivo": "95 - Live com Aprovada - Carolina Sachet - 206º Oficial Investigador de Polícia PC_ES.txt"
+  },
+  {
+    "nome": "José Andrade",
+    "sexo": "M",
+    "colocacao": 11,
+    "cargo": "Oficial Investigador",
+    "orgao": "PC_ES",
+    "estado": "ES",
+    "modalidade": "ampla",
+    "arquivo": "96 - Live com Aprovado - José Andrade - 11º lugar Oficial Investigador de Polícia PC_ES.txt"
+  },
+  {
+    "nome": "Diogo Camargo",
+    "sexo": "M",
+    "colocacao": 3,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "97 - Live com Aprovado - Diogo Camargo - 3° lugar Auditor Fiscal SEFAZ_SP.txt"
+  },
+  {
+    "nome": "Frederico Garcia",
+    "sexo": "M",
+    "colocacao": 25,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_RJ",
+    "estado": "RJ",
+    "modalidade": "ampla",
+    "arquivo": "98 - Live com Aprovado - Frederico Garcia - 25º lugar Auditor Fiscal SEFAZ_RJ.txt"
+  },
+  {
+    "nome": "Isabela Faria",
+    "sexo": "F",
+    "colocacao": 70,
+    "cargo": "Auditor Fiscal",
+    "orgao": "SEFAZ_SP",
+    "estado": "SP",
+    "modalidade": "ampla",
+    "arquivo": "99 - Live com Aprovada - Isabela Faria - 70º lugar Auditor Fiscal SEFAZ_SP.txt"
+  }
+]
